@@ -1,0 +1,3197 @@
+{
+  "patient_cases": {
+    "1": {
+      "id": 1,
+      "patient": {
+        "name": "John Williams",
+        "age": 55,
+        "gender": "Male"
+      },
+      "symptoms": [
+        "Crushing chest pain radiating to left arm",
+        "Shortness of breath",
+        "Diaphoresis",
+        "Nausea"
+      ],
+      "history": [
+        "Hypertension for 10 years",
+        "Type 2 Diabetes",
+        "Smoker (20 pack-years)",
+        "Family history of CAD"
+      ],
+      "vitals": {
+        "bp": "160/95 mmHg",
+        "hr": "110 bpm",
+        "rr": "22/min",
+        "temp": "37.1\u00b0C",
+        "spo2": "94%"
+      },
+      "availableTests": [
+        "ECG",
+        "Troponin I",
+        "Chest X-ray",
+        "CBC",
+        "BMP",
+        "Echocardiogram"
+      ],
+      "testResults": {
+        "ECG": "ST elevation in leads II, III, aVF \u2013 Inferior STEMI",
+        "Troponin I": "8.5 ng/mL (markedly elevated)",
+        "Chest X-ray": "Mild cardiomegaly, no pulmonary edema",
+        "CBC": "WBC 11,200, Hb 14.2, Plt 245,000",
+        "BMP": "Na 140, K 4.2, Cr 1.1, Glucose 210",
+        "Echocardiogram": "Inferior wall hypokinesis, EF 45%"
+      },
+      "correctDiagnosis": "Acute Inferior STEMI",
+      "differentials": [
+        "Unstable Angina",
+        "Aortic Dissection",
+        "Pulmonary Embolism",
+        "Pericarditis"
+      ],
+      "criticalFindings": [
+        "ST elevation in inferior leads",
+        "Elevated troponin",
+        "Risk factors for CAD"
+      ],
+      "chatResponses": {
+        "chest pain": "Heavy pressure, like an elephant on my chest. Started about 2 hours ago while I was watching TV. It's radiating to my left arm and jaw.",
+        "pain": "It's a crushing, squeezing pain right here in the center of my chest. Probably an 8 out of 10. Nothing like I've felt before.",
+        "breathing": "Having trouble catching my breath since the pain started. Feels like I can't get enough air in.",
+        "medications": "I take Amlodipine 5mg for blood pressure and Metformin 500mg twice daily for my sugar. I sometimes forget to take them though.",
+        "smoke": "Yeah, I've been smoking about a pack a day for 20 years. I know I should quit but it's hard.",
+        "family": "My father had a heart attack when he was 52, and my older brother had bypass surgery at 58. Runs in the family I guess.",
+        "allergies": "No known drug allergies. I had a mild reaction to shellfish once but nothing serious.",
+        "alcohol": "I drink socially \u2014 maybe 2-3 beers on weekends. Nothing excessive.",
+        "exercise": "Not much anymore. I used to walk but gained weight and my knees started hurting. Mostly sedentary now.",
+        "nausea": "I feel really nauseous. Almost threw up earlier. My wife had to drive me because I was too dizzy.",
+        "sweat": "I'm drenched in sweat. My shirt is soaked. Started right when the chest pain hit.",
+        "previous": "I've never had chest pain like this before. Occasionally felt some tightness after climbing stairs but it went away with rest.",
+        "onset": "It started suddenly about 2 hours ago. I was just sitting on the couch and it hit me like a ton of bricks.",
+        "exam": "Doctor, it hurts when you press on my chest area. I feel clammy and anxious. Can you tell me what's happening?",
+        "diet": "I eat a lot of fast food and fried stuff. My wife keeps telling me to eat healthier but old habits die hard.",
+        "stress": "Work has been pretty stressful lately. I'm a truck driver and the long hours are tough.",
+        "default": "I'm really scared, doctor. The pain is getting worse. Am I having a heart attack?"
+      }
+    },
+    "2": {
+      "id": 2,
+      "patient": {
+        "name": "Emma Rodriguez",
+        "age": 28,
+        "gender": "Female"
+      },
+      "symptoms": [
+        "Severe headache for 3 days",
+        "Neck stiffness",
+        "Photophobia",
+        "Fever 39.5\u00b0C"
+      ],
+      "history": [
+        "No significant PMH",
+        "Recent URTI 1 week ago"
+      ],
+      "vitals": {
+        "bp": "130/80",
+        "hr": "105 bpm",
+        "rr": "20/min",
+        "temp": "39.5\u00b0C",
+        "spo2": "97%"
+      },
+      "availableTests": [
+        "Lumbar Puncture",
+        "CT Head",
+        "Blood Cultures",
+        "CBC",
+        "CRP"
+      ],
+      "testResults": {
+        "Lumbar Puncture": "WBC 1200 (90% neutrophils), protein 180, glucose 25, Gram+ diplococci",
+        "CT Head": "No mass, no midline shift",
+        "Blood Cultures": "S. pneumoniae (pending)",
+        "CBC": "WBC 18,500 with left shift",
+        "CRP": "185 mg/L (elevated)"
+      },
+      "correctDiagnosis": "Bacterial Meningitis (S. pneumoniae)",
+      "differentials": [
+        "Viral Meningitis",
+        "SAH",
+        "Migraine",
+        "Encephalitis"
+      ],
+      "criticalFindings": [
+        "Meningism",
+        "CSF findings",
+        "Gram-positive diplococci"
+      ],
+      "chatResponses": {
+        "headache": "Worst headache of my life. It's throbbing, all over my head. Light makes it so much worse. It started mildly 3 days ago and has been getting worse every day.",
+        "head": "My whole head is pounding. The pain is constant, intense, and feels like it might explode. I've never had migraines before.",
+        "neck": "My neck is extremely stiff. I can barely move it. Trying to touch my chin to my chest is very painful.",
+        "fever": "I've had a really high fever since yesterday. Took Tylenol but it barely made a dent. I've also been having chills and sweating at night.",
+        "light": "The light is really bothering me. Can you please dim the lights? Even the screen on my phone hurts my eyes.",
+        "rash": "I haven't noticed any rash, but I've been so focused on the headache I might have missed something.",
+        "nausea": "Yes, I've been very nauseous. I've vomited twice today. Can't keep anything down.",
+        "cold": "I had a bad cold about a week ago \u2014 runny nose, sore throat, mild cough. I thought it had gone away but then this headache started.",
+        "medications": "I only take birth control pills. No other medications. I've been taking Tylenol for the headache.",
+        "allergies": "No known allergies to any medications.",
+        "travel": "I haven't traveled recently. I'm a graduate student and have been on campus.",
+        "contact": "My roommate had a cold recently too, but nothing this severe. No one else around me has been this sick.",
+        "confusion": "I've been feeling a bit foggy and confused. My roommate said I wasn't making sense earlier when she found me in bed.",
+        "seizure": "No, I haven't had any seizures. But I've been feeling very irritable and sensitive to sounds too.",
+        "exam": "(Positive Kernig and Brudzinski signs on examination. Patient winces when neck is flexed.)",
+        "default": "I feel terrible, doctor. The light is really bothering me. Everything hurts. Please help me."
+      }
+    },
+    "3": {
+      "id": 3,
+      "patient": {
+        "name": "Robert Chen",
+        "age": 42,
+        "gender": "Male"
+      },
+      "symptoms": [
+        "Severe RLQ abdominal pain",
+        "Nausea/vomiting",
+        "Anorexia",
+        "Low-grade fever"
+      ],
+      "history": [
+        "No prior surgeries",
+        "Social drinker"
+      ],
+      "vitals": {
+        "bp": "125/82",
+        "hr": "95 bpm",
+        "rr": "18/min",
+        "temp": "38.2\u00b0C",
+        "spo2": "98%"
+      },
+      "availableTests": [
+        "CT Abdomen",
+        "Ultrasound",
+        "CBC",
+        "CRP",
+        "Urinalysis",
+        "Lipase"
+      ],
+      "testResults": {
+        "CT Abdomen": "Dilated appendix 12mm with fecalith and fat stranding",
+        "Ultrasound": "Non-compressible tubular structure in RLQ, 13mm",
+        "CBC": "WBC 15,800 with neutrophilia",
+        "CRP": "95 mg/L",
+        "Urinalysis": "Normal",
+        "Lipase": "Normal (42 U/L)"
+      },
+      "correctDiagnosis": "Acute Appendicitis",
+      "differentials": [
+        "Mesenteric Lymphadenitis",
+        "Ureteral Colic",
+        "Crohn's Disease"
+      ],
+      "criticalFindings": [
+        "McBurney point tenderness",
+        "Elevated WBC",
+        "CT findings"
+      ],
+      "chatResponses": {
+        "pain": "The pain started around my belly button yesterday morning. By the evening, it moved to my lower right side. Now it's sharp and constant, maybe 7 out of 10.",
+        "belly": "My lower right belly is really sore. Even walking makes it worse. Every bump in the car ride here was agony.",
+        "stomach": "It started as a dull ache near my belly button, then shifted to the right lower side over about 12 hours.",
+        "eating": "I haven't eaten anything since yesterday. The thought of food makes me nauseous. I vomited once this morning.",
+        "nausea": "Yes, I feel nauseous. I threw up once \u2014 it was mostly bile since I haven't eaten.",
+        "fever": "I've had a low-grade fever since last night. Around 38 degrees. Took some ibuprofen but it didn't help the pain.",
+        "bowel": "I had a normal bowel movement yesterday morning before the pain started. Nothing since then. No diarrhea.",
+        "urine": "Urination has been normal. No burning or blood. I've been going normally.",
+        "medications": "I don't take any regular medications. Just the ibuprofen I took today for the pain.",
+        "allergies": "No drug allergies that I know of.",
+        "alcohol": "I drink socially \u2014 maybe wine with dinner a few times a week. Nothing heavy.",
+        "surgery": "I've never had any surgery before. This is my first time in a hospital actually.",
+        "family": "No family history of bowel diseases or cancer. My parents are both healthy.",
+        "move": "It hurts when I move, cough, or even take deep breaths. I've been trying to lie very still.",
+        "exam": "(Tenderness at McBurney's point. Positive rebound tenderness. Positive Rovsing sign \u2014 RLQ pain with LLQ palpation. Guarding present.)",
+        "default": "The pain gets worse when I move or cough. It's really concentrated in this one spot on my lower right side."
+      }
+    },
+    "4": {
+      "id": 4,
+      "patient": {
+        "name": "Maria Santos",
+        "age": 65,
+        "gender": "Female"
+      },
+      "symptoms": [
+        "Progressive SOB",
+        "Bilateral leg swelling",
+        "Orthopnea",
+        "Weight gain 5kg/2wks"
+      ],
+      "history": [
+        "HTN 20 years",
+        "MI 3 years ago",
+        "T2DM",
+        "AFib"
+      ],
+      "vitals": {
+        "bp": "145/90",
+        "hr": "92 bpm (irreg)",
+        "rr": "24/min",
+        "temp": "36.8\u00b0C",
+        "spo2": "91%"
+      },
+      "availableTests": [
+        "Chest X-ray",
+        "BNP",
+        "Echocardiogram",
+        "ECG",
+        "CBC",
+        "BMP"
+      ],
+      "testResults": {
+        "Chest X-ray": "Bilateral pleural effusions, cardiomegaly, pulmonary congestion",
+        "BNP": "1850 pg/mL (markedly elevated)",
+        "Echocardiogram": "EF 25%, global hypokinesis, moderate MR",
+        "ECG": "AFib rate 92, old inferior Q waves",
+        "CBC": "Hb 11.2",
+        "BMP": "Na 132, K 4.8, Cr 1.6"
+      },
+      "correctDiagnosis": "Acute Decompensated Heart Failure",
+      "differentials": [
+        "PE",
+        "COPD Exacerbation",
+        "Nephrotic Syndrome"
+      ],
+      "criticalFindings": [
+        "Elevated BNP",
+        "EF 25%",
+        "Fluid overload signs"
+      ],
+      "chatResponses": {
+        "breathing": "I can't breathe lying flat at all. I need at least 3 pillows to sleep. Even walking to the bathroom leaves me completely winded.",
+        "breath": "It's been getting worse over the past 2 weeks. I used to be able to walk around the block, now I can barely make it to the kitchen.",
+        "swelling": "My legs have been swelling terribly for about 2 weeks. My ankles are huge. My shoes don't fit anymore. I've noticed my rings are tight too.",
+        "weight": "I've gained about 5 kilograms in just 2 weeks. My clothes are all tight. My daughter noticed my face looks puffy too.",
+        "cough": "I have a dry cough, especially at night when I try to lie down. Sometimes I produce a little bit of pinkish frothy sputum.",
+        "medications": "I take Ramipril, Metoprolol, Warfarin for my AFib, Metformin, and Furosemide. But honestly, I ran out of Furosemide about 10 days ago and didn't refill it.",
+        "heart attack": "Yes, I had a heart attack 3 years ago. They put in two stents. I was doing okay until recently.",
+        "sleep": "I can't sleep lying flat \u2014 I wake up gasping for air. I've been sleeping in my recliner for the past week. Sometimes I wake up suddenly in the middle of the night unable to breathe.",
+        "chest pain": "No chest pain right now, but I feel a heaviness in my chest. It's more like pressure from not being able to breathe.",
+        "diet": "I'll be honest, I've been eating a lot of salty foods lately. My daughter brought me some canned soups and I've been having those regularly.",
+        "urine": "I've actually been urinating less than usual. Much less. And the urine is quite dark.",
+        "fatigue": "I'm exhausted all the time. I have no energy to do anything. Even simple tasks tire me out completely.",
+        "allergies": "I'm allergic to sulfa drugs \u2014 I get a rash. No other allergies.",
+        "family": "My mother had heart problems too. She passed from heart failure at 72.",
+        "exam": "(Elevated JVP, bilateral pitting edema to mid-shin, bibasilar crackles, S3 gallop on auscultation, hepatojugular reflux positive.)",
+        "default": "I'm so tired all the time, doctor. I can barely do anything without getting completely breathless. I'm scared something is really wrong."
+      }
+    },
+    "5": {
+      "id": 5,
+      "patient": {
+        "name": "James O'Brien",
+        "age": 8,
+        "gender": "Male"
+      },
+      "symptoms": [
+        "Wheezing",
+        "Cough 2 days",
+        "Difficulty breathing",
+        "Chest tightness"
+      ],
+      "history": [
+        "Asthmatic since age 4",
+        "Allergic to dust mites/pollen",
+        "Uses salbutamol PRN"
+      ],
+      "vitals": {
+        "bp": "100/65",
+        "hr": "120 bpm",
+        "rr": "32/min",
+        "temp": "37.4\u00b0C",
+        "spo2": "92%"
+      },
+      "availableTests": [
+        "Chest X-ray",
+        "Peak Flow",
+        "ABG",
+        "CBC"
+      ],
+      "testResults": {
+        "Chest X-ray": "Hyperinflated lungs, no consolidation",
+        "Peak Flow": "45% predicted (severe obstruction)",
+        "ABG": "pH 7.38, pCO2 42, pO2 68",
+        "CBC": "WBC 9,200 (eosinophils 8%)"
+      },
+      "correctDiagnosis": "Acute Severe Asthma Exacerbation",
+      "differentials": [
+        "Bronchiolitis",
+        "Foreign Body",
+        "Pneumonia",
+        "Croup"
+      ],
+      "criticalFindings": [
+        "Peak flow <50%",
+        "SpO2 <93%",
+        "Normal pCO2 in acute asthma"
+      ],
+      "chatResponses": {
+        "breathing": "(Uses accessory muscles, speaks in short phrases) It's... hard... to breathe... (visible intercostal retractions)",
+        "breath": "(Tripod position, nasal flaring) I can't... get enough... air...",
+        "cough": "(Parent speaks) He's been coughing a lot for 2 days, especially at night. It's a dry, hacking cough. It got much worse this morning.",
+        "wheeze": "(Audible wheeze even without stethoscope) You can hear it, doctor \u2014 that whistling sound when he breathes out.",
+        "inhaler": "(Parent) He's been using his blue inhaler \u2014 salbutamol \u2014 but it's not helping anymore. He used it 6 times today already.",
+        "trigger": "(Parent) He was playing outside yesterday and it's spring \u2014 lots of pollen. He's allergic to pollen and dust mites. His room was also recently vacuumed.",
+        "medications": "(Parent) He normally just uses his salbutamol inhaler when needed. He was supposed to start a preventer inhaler but we never got around to it.",
+        "allergies": "(Parent) He's allergic to dust mites and pollen. No drug allergies. He gets eczema sometimes too.",
+        "asthma": "(Parent) He was diagnosed with asthma at age 4. Usually it's mild and controlled with the rescue inhaler. He's never been this bad before.",
+        "fever": "(Parent) He had a slight fever this morning \u2014 37.4. He's been a bit under the weather with a cold for a few days.",
+        "previous": "(Parent) He's been to the ER once before for asthma, about 2 years ago, but it wasn't this severe. They gave him a nebulizer and he was fine.",
+        "eat": "(Parent) He hasn't eaten much today. He's too focused on breathing. He drank some water this morning.",
+        "school": "(Parent) He missed school today because he couldn't stop coughing. His teacher called us because he was struggling in class yesterday.",
+        "sleep": "(Parent) He barely slept last night. Kept waking up coughing. He ended up sitting upright in bed propped with pillows.",
+        "exam": "(Widespread bilateral expiratory wheeze, prolonged expiratory phase, tachypnea 32/min, SpO2 92% on room air, using accessory muscles, unable to speak in full sentences)",
+        "default": "(Anxious, sitting upright, tripod position, speaking in short phrases) Can I... have water... please?"
+      }
+    }
+  },
+  "library_resources": {
+    "1": {
+      "id": 1,
+      "title": "Gray's Anatomy",
+      "author": "Henry Gray",
+      "category": "Anatomy",
+      "type": "Book",
+      "year": 2020,
+      "rating": 4.8,
+      "bookmarks": 1240,
+      "pages": 1616,
+      "readingTime": "~80 hrs",
+      "description": "The classic reference for human anatomy, updated with modern imaging.",
+      "content": {
+        "overview": "Gray's Anatomy is the definitive anatomical reference, first published in 1858. The 42nd edition includes over 1,000 detailed anatomical illustrations alongside modern clinical imaging, making it indispensable for medical students and practitioners.",
+        "tableOfContents": [
+          "1. Cells, Tissues & Systems Overview",
+          "2. Embryology & Development",
+          "3. Neuroanatomy",
+          "4. Back & Spinal Cord",
+          "5. Upper Limb",
+          "6. Thorax",
+          "7. Abdomen & Pelvis",
+          "8. Lower Limb",
+          "9. Head & Neck"
+        ],
+        "keyConcepts": [
+          "Anatomical planes and terminology",
+          "Surface anatomy landmarks",
+          "Vascular territories and anastomoses",
+          "Nerve plexuses and dermatomes",
+          "Lymphatic drainage patterns",
+          "Cross-sectional anatomy for imaging"
+        ],
+        "clinicalPearls": [
+          "The anatomical snuffbox contains the radial artery \u2013 used for Allen test",
+          "McBurney's point (1/3 from ASIS to umbilicus) localizes the appendix",
+          "The recurrent laryngeal nerve loops around the subclavian (R) and aortic arch (L)"
+        ]
+      }
+    },
+    "2": {
+      "id": 2,
+      "title": "Guyton & Hall Textbook of Medical Physiology",
+      "author": "John E. Hall",
+      "category": "Physiology",
+      "type": "Book",
+      "year": 2021,
+      "rating": 4.9,
+      "bookmarks": 980,
+      "pages": 1152,
+      "readingTime": "~60 hrs",
+      "description": "Comprehensive physiology textbook covering all organ systems.",
+      "content": {
+        "overview": "The gold standard physiology text used by medical students worldwide. Known for clear explanations of complex physiological mechanisms with clinical correlations throughout.",
+        "tableOfContents": [
+          "1. General Physiology & Cell Function",
+          "2. Membrane Physiology & Action Potentials",
+          "3. Cardiac Physiology",
+          "4. Circulation & Hemodynamics",
+          "5. Respiratory Physiology",
+          "6. Renal Physiology",
+          "7. GI Physiology",
+          "8. Endocrinology",
+          "9. Neurophysiology"
+        ],
+        "keyConcepts": [
+          "Frank-Starling mechanism of cardiac output",
+          "Oxygen-hemoglobin dissociation curve",
+          "Glomerular filtration and tubular reabsorption",
+          "Acid-base balance and Henderson-Hasselbalch equation",
+          "Hormonal feedback loops",
+          "Autonomic nervous system regulation"
+        ],
+        "clinicalPearls": [
+          "A right shift in the O2-Hb curve (\u2191temp, \u2191CO2, \u21912,3-DPG, \u2193pH) promotes O2 unloading",
+          "GFR is normally ~125 mL/min or 180 L/day",
+          "Cardiac output = Heart Rate \u00d7 Stroke Volume (~5 L/min at rest)"
+        ]
+      }
+    },
+    "3": {
+      "id": 3,
+      "title": "Goodman & Gilman's Pharmacological Basis of Therapeutics",
+      "author": "Brunton et al.",
+      "category": "Pharmacology",
+      "type": "Book",
+      "year": 2023,
+      "rating": 4.7,
+      "bookmarks": 756,
+      "pages": 1440,
+      "readingTime": "~75 hrs",
+      "description": "The gold standard pharmacology reference.",
+      "content": {
+        "overview": "The most authoritative pharmacology reference covering pharmacokinetics, pharmacodynamics, and clinical therapeutics for all drug classes.",
+        "tableOfContents": [
+          "1. Pharmacokinetics & Pharmacodynamics",
+          "2. Autonomic Pharmacology",
+          "3. CNS Pharmacology",
+          "4. Cardiovascular Drugs",
+          "5. Anti-inflammatory & Immunomodulators",
+          "6. Antimicrobials",
+          "7. Anticancer Drugs",
+          "8. Endocrine Pharmacology",
+          "9. Toxicology"
+        ],
+        "keyConcepts": [
+          "Volume of distribution and clearance",
+          "CYP450 enzyme interactions",
+          "Receptor theory: agonists, antagonists, partial agonists",
+          "Therapeutic index and safety margin",
+          "Drug metabolism phases I and II",
+          "Pharmacogenomics"
+        ],
+        "clinicalPearls": [
+          "Warfarin has a narrow therapeutic index \u2013 monitor INR closely",
+          "CYP3A4 metabolizes ~50% of all drugs \u2013 watch for interactions",
+          "Loading dose = Vd \u00d7 target concentration / bioavailability"
+        ]
+      }
+    },
+    "4": {
+      "id": 4,
+      "title": "Robbins & Cotran Pathologic Basis of Disease",
+      "author": "Kumar, Abbas, Aster",
+      "category": "Pathology",
+      "type": "Book",
+      "year": 2021,
+      "rating": 4.9,
+      "bookmarks": 1100,
+      "pages": 1392,
+      "readingTime": "~70 hrs",
+      "description": "Essential pathology text with clinical correlations.",
+      "content": {
+        "overview": "The most widely used pathology textbook worldwide. Integrates morphologic changes with pathogenic mechanisms and clinical significance.",
+        "tableOfContents": [
+          "1. Cell Injury, Death & Adaptation",
+          "2. Inflammation & Repair",
+          "3. Hemodynamic Disorders",
+          "4. Genetic Disorders",
+          "5. Neoplasia",
+          "6. Infectious Diseases",
+          "7. Cardiovascular Pathology",
+          "8. Respiratory Pathology",
+          "9. GI & Hepatobiliary",
+          "10. Renal & Urinary"
+        ],
+        "keyConcepts": [
+          "Types of necrosis: coagulative, liquefactive, caseous, fat, fibrinoid",
+          "Apoptosis vs necrosis pathways",
+          "Metaplasia \u2192 dysplasia \u2192 carcinoma sequence",
+          "Tumor markers and grading systems",
+          "Amyloidosis classification",
+          "Granulomatous inflammation"
+        ],
+        "clinicalPearls": [
+          "Caseous necrosis = think TB until proven otherwise",
+          "Reed-Sternberg cells are pathognomonic for Hodgkin lymphoma",
+          "Auer rods in blast cells = Acute Myeloid Leukemia (AML)"
+        ]
+      }
+    },
+    "5": {
+      "id": 5,
+      "title": "Harrison's Principles of Internal Medicine",
+      "author": "Kasper et al.",
+      "category": "Medicine",
+      "type": "Book",
+      "year": 2022,
+      "rating": 4.8,
+      "bookmarks": 890,
+      "pages": 3528,
+      "readingTime": "~150 hrs",
+      "description": "The definitive internal medicine reference.",
+      "content": {
+        "overview": "The bible of internal medicine, providing comprehensive coverage of every medical condition with evidence-based diagnostic and therapeutic approaches.",
+        "tableOfContents": [
+          "1. Cardinal Manifestations of Disease",
+          "2. Genetics & Disease",
+          "3. Oncology & Hematology",
+          "4. Infectious Diseases",
+          "5. Cardiology",
+          "6. Pulmonology",
+          "7. Nephrology",
+          "8. Gastroenterology",
+          "9. Endocrinology",
+          "10. Rheumatology & Immunology"
+        ],
+        "keyConcepts": [
+          "Systematic approach to differential diagnosis",
+          "Evidence-based treatment algorithms",
+          "Screening guidelines and preventive medicine",
+          "Interpretation of laboratory and imaging studies",
+          "Pharmacotherapy principles"
+        ],
+        "clinicalPearls": [
+          "JVP elevation + bilateral crackles + peripheral edema = heart failure triad",
+          "Troponin I peaks 12-24 hrs after MI, remains elevated 7-10 days",
+          "CURB-65 score guides pneumonia management: inpatient vs outpatient"
+        ]
+      }
+    },
+    "6": {
+      "id": 6,
+      "title": "Schwartz's Principles of Surgery",
+      "author": "Brunicardi et al.",
+      "category": "Surgery",
+      "type": "Book",
+      "year": 2019,
+      "rating": 4.6,
+      "bookmarks": 650,
+      "pages": 2048,
+      "readingTime": "~100 hrs",
+      "description": "Comprehensive surgical principles and techniques.",
+      "content": {
+        "overview": "The leading surgery textbook covering fundamental surgical science, trauma, critical care, and all surgical specialties with detailed operative techniques.",
+        "tableOfContents": [
+          "1. Systemic Response to Injury",
+          "2. Fluid & Electrolyte Management",
+          "3. Hemostasis & Transfusion",
+          "4. Wound Healing",
+          "5. Trauma & Critical Care",
+          "6. Burns",
+          "7. Surgical Oncology",
+          "8. Transplantation",
+          "9. GI Surgery"
+        ],
+        "keyConcepts": [
+          "Wound classification: clean, clean-contaminated, contaminated, dirty",
+          "Fluid resuscitation in burns: Parkland formula",
+          "ATLS primary and secondary survey",
+          "Surgical margins in oncology",
+          "Anastomotic leak prevention"
+        ],
+        "clinicalPearls": [
+          "Parkland formula: 4mL \u00d7 %TBSA \u00d7 kg over 24hrs (half in first 8hrs)",
+          "Rule of 2s for Meckel diverticulum: 2% prevalence, 2 feet from ileocecal valve, 2 inches long",
+          "Charcot triad (pain, fever, jaundice) = cholangitis"
+        ]
+      }
+    },
+    "7": {
+      "id": 7,
+      "title": "WHO Hypertension Guidelines 2023",
+      "author": "WHO",
+      "category": "Medicine",
+      "type": "Clinical Guidelines",
+      "year": 2023,
+      "rating": 4.5,
+      "bookmarks": 430,
+      "pages": 84,
+      "readingTime": "~3 hrs",
+      "description": "Updated WHO guidelines on diagnosis and management of hypertension.",
+      "content": {
+        "overview": "Evidence-based clinical guidelines for the diagnosis, risk stratification, and step-wise pharmacological management of hypertension in adults, issued by the World Health Organization.",
+        "tableOfContents": [
+          "1. Epidemiology of Hypertension",
+          "2. Blood Pressure Measurement Standards",
+          "3. Diagnostic Criteria & Classification",
+          "4. Cardiovascular Risk Assessment",
+          "5. Non-Pharmacological Interventions",
+          "6. Pharmacological Treatment Algorithm",
+          "7. Special Populations"
+        ],
+        "keyConcepts": [
+          "Hypertension defined as \u2265140/90 mmHg (WHO) or \u2265130/80 (ACC/AHA)",
+          "Step-wise approach: lifestyle \u2192 monotherapy \u2192 combination therapy",
+          "First-line agents: ACEi/ARB, CCB, or thiazide diuretic",
+          "Target BP <130/80 in high-risk patients",
+          "ABPM for white-coat hypertension"
+        ],
+        "clinicalPearls": [
+          "ACEi + ARB dual therapy is NOT recommended (ONTARGET trial)",
+          "ACEi \u2192 dry cough? Switch to ARB",
+          "Hypertensive emergency: >180/120 with end-organ damage \u2192 IV labetalol or nitroprusside"
+        ]
+      }
+    },
+    "8": {
+      "id": 8,
+      "title": "CRISPR Gene Therapy in Sickle Cell Disease",
+      "author": "Frangoul et al.",
+      "category": "Medicine",
+      "type": "Research Paper",
+      "year": 2024,
+      "rating": 4.9,
+      "bookmarks": 320,
+      "pages": 12,
+      "readingTime": "~45 min",
+      "description": "Landmark paper on CRISPR-based treatment for sickle cell disease.",
+      "content": {
+        "overview": "This landmark NEJM paper reports the results of CRISPR-Cas9 gene editing (exagamglogene autotemcel) in patients with severe sickle cell disease, achieving transfusion independence in the majority of patients.",
+        "tableOfContents": [
+          "Abstract",
+          "Introduction & Background",
+          "Methods: CRISPR-Cas9 editing of BCL11A",
+          "Patient Selection & Study Design",
+          "Results: Fetal Hemoglobin Induction",
+          "Safety & Adverse Events",
+          "Discussion & Future Directions"
+        ],
+        "keyConcepts": [
+          "CRISPR-Cas9 mechanism: guide RNA directs Cas9 nuclease to target DNA",
+          "BCL11A gene silencing reactivates fetal hemoglobin (HbF)",
+          "Autologous HSC transplant after ex vivo editing",
+          "HbF >20% prevents sickling",
+          "Myeloablative conditioning required"
+        ],
+        "clinicalPearls": [
+          "Sickle cell is caused by a Glu\u2192Val substitution at position 6 of \u03b2-globin (HbS)",
+          "HbF (\u03b12\u03b32) inhibits HbS polymerization",
+          "First FDA-approved CRISPR therapy: Casgevy (Dec 2023)"
+        ]
+      }
+    },
+    "9": {
+      "id": 9,
+      "title": "Netter's Atlas of Human Anatomy",
+      "author": "Frank H. Netter",
+      "category": "Anatomy",
+      "type": "Book",
+      "year": 2019,
+      "rating": 4.9,
+      "bookmarks": 1500,
+      "pages": 672,
+      "readingTime": "~40 hrs",
+      "description": "Beautifully illustrated atlas of human anatomy.",
+      "content": {
+        "overview": "Dr. Frank Netter's masterpiece featuring over 500 hand-painted anatomical illustrations. The gold standard visual anatomy reference, organized by region.",
+        "tableOfContents": [
+          "1. Head & Neck",
+          "2. Back & Spinal Cord",
+          "3. Thorax",
+          "4. Abdomen",
+          "5. Pelvis & Perineum",
+          "6. Upper Limb",
+          "7. Lower Limb"
+        ],
+        "keyConcepts": [
+          "Regional anatomy organization",
+          "Surgical approaches and anatomical relationships",
+          "Vascular and nerve supply illustrations",
+          "Cross-sectional correlation with CT/MRI",
+          "Surface anatomy landmarks"
+        ],
+        "clinicalPearls": [
+          "The brachial plexus: Roots-Trunks-Divisions-Cords-Branches",
+          "Inguinal canal boundaries are critical for hernia surgery",
+          "Triangle of Calot contains the cystic artery \u2013 key landmark in cholecystectomy"
+        ]
+      }
+    },
+    "10": {
+      "id": 10,
+      "title": "Cardiac Auscultation Masterclass",
+      "author": "MeduVerse",
+      "category": "Medicine",
+      "type": "Video",
+      "year": 2024,
+      "rating": 4.7,
+      "bookmarks": 280,
+      "pages": null,
+      "readingTime": "~2 hrs",
+      "description": "Video series on heart sounds and murmurs.",
+      "content": {
+        "overview": "A comprehensive video masterclass covering normal and abnormal heart sounds, with high-fidelity audio recordings and clinical correlation for each murmur type.",
+        "tableOfContents": [
+          "Module 1: Normal Heart Sounds (S1, S2)",
+          "Module 2: S3 & S4 Gallops",
+          "Module 3: Systolic Murmurs",
+          "Module 4: Diastolic Murmurs",
+          "Module 5: Continuous Murmurs",
+          "Module 6: Prosthetic Valve Sounds",
+          "Module 7: Clinical Cases & Practice"
+        ],
+        "keyConcepts": [
+          "S1 = mitral & tricuspid valve closure (lub)",
+          "S2 = aortic & pulmonic valve closure (dub)",
+          "S3 gallop = volume overload (HF)",
+          "S4 gallop = stiff ventricle (HTN, HCM)",
+          "Systolic murmurs: AS, MR, VSD, flow murmur",
+          "Diastolic murmurs: AR, MS"
+        ],
+        "clinicalPearls": [
+          "Aortic stenosis: crescendo-decrescendo systolic murmur radiating to carotids",
+          "Mitral regurgitation: holosystolic murmur at apex radiating to axilla",
+          "Austin Flint murmur = functional MS due to severe AR jet hitting anterior mitral leaflet"
+        ]
+      }
+    },
+    "11": {
+      "id": 11,
+      "title": "Rapid Review: Biochemistry",
+      "author": "Pelley & Goljan",
+      "category": "Pathology",
+      "type": "Notes",
+      "year": 2022,
+      "rating": 4.4,
+      "bookmarks": 560,
+      "pages": 256,
+      "readingTime": "~12 hrs",
+      "description": "High-yield biochemistry review notes.",
+      "content": {
+        "overview": "Concise, high-yield biochemistry review designed for board preparation. Focuses on clinically relevant biochemistry with pathology correlations.",
+        "tableOfContents": [
+          "1. Amino Acids & Proteins",
+          "2. Enzymes & Kinetics",
+          "3. Carbohydrate Metabolism",
+          "4. Lipid Metabolism",
+          "5. Nucleotide Metabolism",
+          "6. Molecular Biology (DNA/RNA)",
+          "7. Nutrition & Vitamins",
+          "8. Metabolic Disorders"
+        ],
+        "keyConcepts": [
+          "Glycolysis, TCA cycle, and oxidative phosphorylation",
+          "Rate-limiting enzymes for each metabolic pathway",
+          "Inborn errors of metabolism",
+          "Vitamin deficiency syndromes",
+          "Enzyme inhibition: competitive vs non-competitive"
+        ],
+        "clinicalPearls": [
+          "PKU: deficiency of phenylalanine hydroxylase \u2192 musty odor, intellectual disability",
+          "Wernicke encephalopathy: thiamine (B1) deficiency \u2192 confusion, ataxia, ophthalmoplegia",
+          "Rate-limiting enzyme of cholesterol synthesis: HMG-CoA reductase (target of statins)"
+        ]
+      }
+    },
+    "12": {
+      "id": 12,
+      "title": "Pediatric Emergency Protocols",
+      "author": "AAP",
+      "category": "Pediatrics",
+      "type": "Clinical Guidelines",
+      "year": 2023,
+      "rating": 4.6,
+      "bookmarks": 210,
+      "pages": 148,
+      "readingTime": "~6 hrs",
+      "description": "Evidence-based emergency management in pediatrics.",
+      "content": {
+        "overview": "AAP guidelines for management of pediatric emergencies including PALS algorithms, neonatal resuscitation, status epilepticus, anaphylaxis, and DKA protocols.",
+        "tableOfContents": [
+          "1. Pediatric Assessment Triangle",
+          "2. PALS Algorithms",
+          "3. Neonatal Resuscitation (NRP)",
+          "4. Pediatric Sepsis",
+          "5. Status Epilepticus",
+          "6. Anaphylaxis",
+          "7. DKA Management",
+          "8. Poisoning & Ingestions"
+        ],
+        "keyConcepts": [
+          "Pediatric Assessment Triangle: Appearance, Work of Breathing, Circulation",
+          "Weight-based drug dosing",
+          "Broselow tape for emergency sizing",
+          "Defibrillation: 2 J/kg \u2192 4 J/kg",
+          "Fluid bolus: 20 mL/kg NS, reassess"
+        ],
+        "clinicalPearls": [
+          "Pediatric cardiac arrest is usually respiratory, not cardiac, in origin",
+          "Neonatal resuscitation: dry, stimulate, suction, PPV before intubation",
+          "DKA in children: 10 mL/kg NS bolus, then insulin 0.1 U/kg/hr \u2013 watch for cerebral edema"
+        ]
+      }
+    },
+    "13": {
+      "id": 13,
+      "title": "Chest X-ray Interpretation Guide",
+      "author": "MeduVerse",
+      "category": "Radiology",
+      "type": "Video",
+      "year": 2024,
+      "rating": 4.8,
+      "bookmarks": 390,
+      "pages": null,
+      "readingTime": "~1.5 hrs",
+      "description": "Systematic approach to reading chest radiographs.",
+      "content": {
+        "overview": "Video guide teaching a systematic approach to chest X-ray interpretation using the ABCDE method, with 50+ real clinical images covering normal variants and common pathologies.",
+        "tableOfContents": [
+          "Module 1: ABCDE Systematic Approach",
+          "Module 2: Normal CXR Anatomy",
+          "Module 3: Consolidation & Pneumonia",
+          "Module 4: Pleural Effusion & Pneumothorax",
+          "Module 5: Cardiomegaly & Heart Failure",
+          "Module 6: Lung Masses & Nodules",
+          "Module 7: Trauma CXR"
+        ],
+        "keyConcepts": [
+          "ABCDE: Airway, Breathing, Cardiac, Diaphragm, Everything else",
+          "Silhouette sign for localization",
+          "Air bronchogram = alveolar consolidation",
+          "Cardiothoracic ratio >0.5 = cardiomegaly",
+          "Meniscus sign = pleural effusion"
+        ],
+        "clinicalPearls": [
+          "Tension pneumothorax: tracheal deviation AWAY from affected side \u2013 needle decompression before CXR",
+          "Kerley B lines = interstitial pulmonary edema (heart failure)",
+          "Sail sign on lateral CXR = thymoma/thymic mass"
+        ]
+      }
+    },
+    "14": {
+      "id": 14,
+      "title": "Antimicrobial Stewardship Guidelines",
+      "author": "IDSA",
+      "category": "Pharmacology",
+      "type": "Clinical Guidelines",
+      "year": 2023,
+      "rating": 4.5,
+      "bookmarks": 180,
+      "pages": 96,
+      "readingTime": "~4 hrs",
+      "description": "Best practices for antibiotic prescribing.",
+      "content": {
+        "overview": "IDSA guidelines on antimicrobial stewardship principles, optimal empiric therapy selection, de-escalation strategies, and combating antimicrobial resistance.",
+        "tableOfContents": [
+          "1. Principles of Antimicrobial Stewardship",
+          "2. Empiric vs Targeted Therapy",
+          "3. Common Infection Protocols",
+          "4. De-escalation Strategies",
+          "5. Duration of Therapy",
+          "6. Special Populations",
+          "7. Antimicrobial Resistance Patterns"
+        ],
+        "keyConcepts": [
+          "Empiric \u2192 targeted therapy based on culture & sensitivity",
+          "Narrow-spectrum preferred over broad-spectrum when possible",
+          "Biomarker-guided therapy (procalcitonin)",
+          "Antibiotic time-outs at 48-72 hours",
+          "IV to oral switch criteria"
+        ],
+        "clinicalPearls": [
+          "Community-acquired pneumonia: amoxicillin (mild) or amoxicillin-clavulanate + macrolide (moderate)",
+          "MRSA coverage: vancomycin or linezolid",
+          "C. diff risk increases with fluoroquinolones, clindamycin, and cephalosporins"
+        ]
+      }
+    },
+    "15": {
+      "id": 15,
+      "title": "Clinical Anatomy of the Abdomen",
+      "author": "MeduVerse",
+      "category": "Anatomy",
+      "type": "Notes",
+      "year": 2024,
+      "rating": 4.6,
+      "bookmarks": 340,
+      "pages": 48,
+      "readingTime": "~3 hrs",
+      "description": "Concise notes on abdominal anatomy with clinical correlations.",
+      "content": {
+        "overview": "High-yield review of abdominal anatomy covering the 9-region and 4-quadrant systems, peritoneal cavity, GI tract, hepatobiliary system, and retroperitoneal structures with surgical relevance.",
+        "tableOfContents": [
+          "1. Abdominal Wall & Regions",
+          "2. Peritoneal Cavity & Mesenteries",
+          "3. Esophagus & Stomach",
+          "4. Small & Large Intestine",
+          "5. Liver, Gallbladder & Biliary System",
+          "6. Pancreas & Spleen",
+          "7. Kidneys & Ureters",
+          "8. Abdominal Vasculature"
+        ],
+        "keyConcepts": [
+          "9 abdominal regions and their contents",
+          "Peritoneal vs retroperitoneal organs (SAD PUCKER)",
+          "Portal-systemic anastomoses",
+          "Blood supply: celiac trunk, SMA, IMA",
+          "Referred pain patterns"
+        ],
+        "clinicalPearls": [
+          "SAD PUCKER retroperitoneal organs: Suprarenal, Aorta/IVC, Duodenum (2-4), Pancreas, Ureters, Colon (asc/desc), Kidneys, Esophagus, Rectum",
+          "Kehr sign: left shoulder pain from splenic rupture (referred via phrenic nerve)",
+          "Rovsing sign: RLQ pain upon LLQ palpation = appendicitis"
+        ]
+      }
+    }
+  },
+  "anatomy_systems": {
+    "skeletal": {
+      "id": "skeletal",
+      "name": "Skeletal System",
+      "icon": "\ud83e\uddb4",
+      "color": "#E8EAF6",
+      "accentColor": "#3F51B5",
+      "description": "Framework of bones and connective tissue providing support and protection",
+      "organCount": 206,
+      "organs": [
+        {
+          "name": "Skull",
+          "function": "Protects the brain and supports facial structures",
+          "clinicalImportance": "Fractures can lead to intracranial hemorrhage",
+          "bloodSupply": "External and internal carotid arteries",
+          "innervation": "Cranial nerves (V, VII)",
+          "histology": "Flat bones with diploe",
+          "diseases": [
+            "Craniosynostosis",
+            "Paget's Disease",
+            "Osteomyelitis"
+          ],
+          "cases": [
+            "Depressed skull fracture in trauma patient"
+          ]
+        },
+        {
+          "name": "Vertebral Column",
+          "function": "Supports body weight and protects spinal cord",
+          "clinicalImportance": "Herniated discs can compress spinal nerves",
+          "bloodSupply": "Vertebral arteries, segmental arteries",
+          "innervation": "Spinal nerves",
+          "histology": "Irregular bones with trabecular bone",
+          "diseases": [
+            "Scoliosis",
+            "Spinal Stenosis",
+            "Spondylolisthesis"
+          ],
+          "cases": [
+            "Lower back pain with radiculopathy"
+          ]
+        },
+        {
+          "name": "Femur",
+          "function": "Supports body weight during standing and locomotion",
+          "clinicalImportance": "Hip fractures common in elderly",
+          "bloodSupply": "Medial and lateral circumflex femoral arteries",
+          "innervation": "Femoral nerve, sciatic nerve",
+          "histology": "Long bone with cortical and cancellous bone",
+          "diseases": [
+            "Avascular necrosis",
+            "Osteoporotic fracture"
+          ],
+          "cases": [
+            "Elderly patient with hip fracture after fall"
+          ]
+        }
+      ]
+    },
+    "muscular": {
+      "id": "muscular",
+      "name": "Muscular System",
+      "icon": "\ud83d\udcaa",
+      "color": "#FCE4EC",
+      "accentColor": "#E91E63",
+      "description": "Muscles that enable movement, posture maintenance, and heat production",
+      "organCount": 600,
+      "organs": [
+        {
+          "name": "Heart (Cardiac Muscle)",
+          "function": "Pumps blood throughout the body",
+          "clinicalImportance": "Myocardial infarction is a leading cause of death",
+          "bloodSupply": "Coronary arteries",
+          "innervation": "Vagus nerve, sympathetic trunk",
+          "histology": "Branched, striated, intercalated discs",
+          "diseases": [
+            "Cardiomyopathy",
+            "Myocarditis",
+            "Heart Failure"
+          ],
+          "cases": [
+            "Acute MI with ST elevation"
+          ]
+        },
+        {
+          "name": "Diaphragm",
+          "function": "Primary muscle of respiration",
+          "clinicalImportance": "Paralysis causes respiratory compromise",
+          "bloodSupply": "Phrenic arteries, musculophrenic artery",
+          "innervation": "Phrenic nerve (C3-C5)",
+          "histology": "Skeletal muscle with central tendon",
+          "diseases": [
+            "Diaphragmatic hernia",
+            "Eventration"
+          ],
+          "cases": [
+            "Newborn with congenital diaphragmatic hernia"
+          ]
+        }
+      ]
+    },
+    "nervous": {
+      "id": "nervous",
+      "name": "Nervous System",
+      "icon": "\ud83e\udde0",
+      "color": "#F3E5F5",
+      "accentColor": "#9C27B0",
+      "description": "Controls and coordinates body activities through electrical signals",
+      "organCount": 95,
+      "organs": [
+        {
+          "name": "Brain",
+          "function": "Center of thought, memory, emotion, and motor control",
+          "clinicalImportance": "Stroke is a major cause of disability",
+          "bloodSupply": "Internal carotid and vertebral arteries (Circle of Willis)",
+          "innervation": "Cranial nerves",
+          "histology": "Grey matter (neurons) and white matter (axons)",
+          "diseases": [
+            "Stroke",
+            "Alzheimer's Disease",
+            "Brain Tumors",
+            "Epilepsy"
+          ],
+          "cases": [
+            "Middle-aged patient with sudden hemiplegia"
+          ]
+        },
+        {
+          "name": "Spinal Cord",
+          "function": "Relay center between brain and body",
+          "clinicalImportance": "Injury leads to paralysis",
+          "bloodSupply": "Anterior and posterior spinal arteries",
+          "innervation": "31 pairs of spinal nerves",
+          "histology": "Central grey matter, peripheral white matter",
+          "diseases": [
+            "Multiple Sclerosis",
+            "Syringomyelia",
+            "ALS"
+          ],
+          "cases": [
+            "Trauma patient with sensory loss below T10"
+          ]
+        }
+      ]
+    },
+    "cardiovascular": {
+      "id": "cardiovascular",
+      "name": "Cardiovascular System",
+      "icon": "\u2764\ufe0f",
+      "color": "#FFEBEE",
+      "accentColor": "#F44336",
+      "description": "Transports blood, nutrients, and oxygen throughout the body",
+      "organCount": 12,
+      "organs": [
+        {
+          "name": "Heart",
+          "function": "Pumps oxygenated and deoxygenated blood",
+          "clinicalImportance": "Heart disease is the #1 killer worldwide",
+          "bloodSupply": "Left and right coronary arteries",
+          "innervation": "Cardiac plexus (sympathetic + parasympathetic)",
+          "histology": "Three layers: endocardium, myocardium, epicardium",
+          "diseases": [
+            "Coronary Artery Disease",
+            "Valve Disease",
+            "Arrhythmias",
+            "Heart Failure"
+          ],
+          "cases": [
+            "Chest pain with ECG changes"
+          ]
+        },
+        {
+          "name": "Aorta",
+          "function": "Distributes oxygenated blood to systemic circulation",
+          "clinicalImportance": "Aneurysm rupture is often fatal",
+          "bloodSupply": "Vasa vasorum",
+          "innervation": "Aortic plexus",
+          "histology": "Elastic artery with thick tunica media",
+          "diseases": [
+            "Aortic Aneurysm",
+            "Aortic Dissection",
+            "Coarctation"
+          ],
+          "cases": [
+            "Tearing chest pain radiating to back"
+          ]
+        }
+      ]
+    },
+    "respiratory": {
+      "id": "respiratory",
+      "name": "Respiratory System",
+      "icon": "\ud83e\udec1",
+      "color": "#E0F7FA",
+      "accentColor": "#00BCD4",
+      "description": "Facilitates gas exchange between the body and the environment",
+      "organCount": 8,
+      "organs": [
+        {
+          "name": "Lungs",
+          "function": "Gas exchange - O2 in, CO2 out",
+          "clinicalImportance": "Pneumonia and lung cancer are major causes of death",
+          "bloodSupply": "Pulmonary arteries (deoxygenated), bronchial arteries (oxygenated)",
+          "innervation": "Vagus nerve, phrenic nerve",
+          "histology": "Type I and II pneumocytes in alveoli",
+          "diseases": [
+            "Pneumonia",
+            "COPD",
+            "Asthma",
+            "Lung Cancer",
+            "Pulmonary Embolism"
+          ],
+          "cases": [
+            "Shortness of breath with productive cough"
+          ]
+        },
+        {
+          "name": "Trachea",
+          "function": "Conducts air to and from the lungs",
+          "clinicalImportance": "Obstruction is a medical emergency",
+          "bloodSupply": "Inferior thyroid artery",
+          "innervation": "Recurrent laryngeal nerve",
+          "histology": "C-shaped cartilage rings, pseudostratified epithelium",
+          "diseases": [
+            "Tracheomalacia",
+            "Tracheal Stenosis"
+          ],
+          "cases": [
+            "Foreign body aspiration in a child"
+          ]
+        }
+      ]
+    },
+    "digestive": {
+      "id": "digestive",
+      "name": "Digestive System",
+      "icon": "\ud83e\udec3",
+      "color": "#FFF3E0",
+      "accentColor": "#FF9800",
+      "description": "Breaks down food into nutrients for absorption and energy",
+      "organCount": 10,
+      "organs": [
+        {
+          "name": "Liver",
+          "function": "Metabolism, detoxification, bile production",
+          "clinicalImportance": "Cirrhosis and hepatitis are global health issues",
+          "bloodSupply": "Hepatic artery and portal vein (dual supply)",
+          "innervation": "Hepatic plexus (sympathetic + vagus)",
+          "histology": "Hepatocytes arranged in lobules",
+          "diseases": [
+            "Cirrhosis",
+            "Hepatitis",
+            "Hepatocellular Carcinoma"
+          ],
+          "cases": [
+            "Jaundice with ascites"
+          ]
+        },
+        {
+          "name": "Stomach",
+          "function": "Mechanical and chemical digestion of food",
+          "clinicalImportance": "Peptic ulcers can cause life-threatening bleeding",
+          "bloodSupply": "Celiac trunk branches",
+          "innervation": "Vagus nerve (parasympathetic)",
+          "histology": "Gastric glands with parietal and chief cells",
+          "diseases": [
+            "Gastric Ulcer",
+            "Gastric Cancer",
+            "GERD"
+          ],
+          "cases": [
+            "Epigastric pain relieved by eating"
+          ]
+        }
+      ]
+    },
+    "endocrine": {
+      "id": "endocrine",
+      "name": "Endocrine System",
+      "icon": "\ud83e\uddec",
+      "color": "#E8F5E9",
+      "accentColor": "#4CAF50",
+      "description": "Regulates body functions through hormones",
+      "organCount": 9,
+      "organs": [
+        {
+          "name": "Thyroid Gland",
+          "function": "Produces T3/T4 regulating metabolism",
+          "clinicalImportance": "Thyroid disorders affect millions worldwide",
+          "bloodSupply": "Superior and inferior thyroid arteries",
+          "innervation": "Superior and recurrent laryngeal nerves (nearby)",
+          "histology": "Follicular cells with colloid",
+          "diseases": [
+            "Hypothyroidism",
+            "Hyperthyroidism",
+            "Thyroid Cancer",
+            "Goiter"
+          ],
+          "cases": [
+            "Weight gain, fatigue, cold intolerance"
+          ]
+        },
+        {
+          "name": "Pancreas",
+          "function": "Produces insulin, glucagon, and digestive enzymes",
+          "clinicalImportance": "Diabetes mellitus is a global epidemic",
+          "bloodSupply": "Splenic artery, pancreaticoduodenal arteries",
+          "innervation": "Vagus nerve, splanchnic nerves",
+          "histology": "Islets of Langerhans (endocrine) + acinar cells (exocrine)",
+          "diseases": [
+            "Diabetes Mellitus",
+            "Pancreatitis",
+            "Pancreatic Cancer"
+          ],
+          "cases": [
+            "Polyuria, polydipsia, weight loss in young patient"
+          ]
+        }
+      ]
+    },
+    "urinary": {
+      "id": "urinary",
+      "name": "Urinary System",
+      "icon": "\ud83e\uded8",
+      "color": "#FFF8E1",
+      "accentColor": "#FFC107",
+      "description": "Filters blood and produces urine to remove waste products",
+      "organCount": 5,
+      "organs": [
+        {
+          "name": "Kidneys",
+          "function": "Filter blood, regulate fluid and electrolyte balance",
+          "clinicalImportance": "Chronic kidney disease affects 10% of population",
+          "bloodSupply": "Renal arteries (from abdominal aorta)",
+          "innervation": "Renal plexus",
+          "histology": "Nephrons with glomeruli and tubules",
+          "diseases": [
+            "Chronic Kidney Disease",
+            "Kidney Stones",
+            "Glomerulonephritis",
+            "Renal Cell Carcinoma"
+          ],
+          "cases": [
+            "Elevated creatinine with edema"
+          ]
+        }
+      ]
+    },
+    "reproductive": {
+      "id": "reproductive",
+      "name": "Reproductive System",
+      "icon": "\ud83e\uddea",
+      "color": "#FCE4EC",
+      "accentColor": "#E91E63",
+      "description": "Produces gametes and facilitates reproduction",
+      "organCount": 8,
+      "organs": [
+        {
+          "name": "Uterus",
+          "function": "Site of embryo implantation and fetal development",
+          "clinicalImportance": "Uterine pathology is common in gynecology",
+          "bloodSupply": "Uterine artery (from internal iliac)",
+          "innervation": "Inferior hypogastric plexus",
+          "histology": "Endometrium, myometrium, perimetrium",
+          "diseases": [
+            "Endometriosis",
+            "Fibroids",
+            "Endometrial Cancer"
+          ],
+          "cases": [
+            "Heavy menstrual bleeding with anemia"
+          ]
+        }
+      ]
+    }
+  },
+  "drugs": {
+    "Paracetamol": {
+      "name": "Paracetamol",
+      "category": "Analgesic/Antipyretic",
+      "mechanism": "COX inhibitor (central)"
+    },
+    "Warfarin": {
+      "name": "Warfarin",
+      "category": "Anticoagulant",
+      "mechanism": "Vitamin K antagonist"
+    },
+    "Aspirin": {
+      "name": "Aspirin",
+      "category": "NSAID/Antiplatelet",
+      "mechanism": "Irreversible COX-1 inhibitor"
+    },
+    "Metformin": {
+      "name": "Metformin",
+      "category": "Antidiabetic",
+      "mechanism": "AMPK activator, reduces hepatic glucose production"
+    },
+    "Amlodipine": {
+      "name": "Amlodipine",
+      "category": "Calcium Channel Blocker",
+      "mechanism": "L-type calcium channel blockade"
+    },
+    "Atorvastatin": {
+      "name": "Atorvastatin",
+      "category": "Statin",
+      "mechanism": "HMG-CoA reductase inhibitor"
+    },
+    "Amoxicillin": {
+      "name": "Amoxicillin",
+      "category": "Antibiotic",
+      "mechanism": "Beta-lactam, inhibits cell wall synthesis"
+    },
+    "Omeprazole": {
+      "name": "Omeprazole",
+      "category": "PPI",
+      "mechanism": "Irreversible H+/K+ ATPase inhibitor"
+    },
+    "Metoprolol": {
+      "name": "Metoprolol",
+      "category": "Beta-Blocker",
+      "mechanism": "Selective \u03b21-adrenergic receptor antagonist"
+    },
+    "Lisinopril": {
+      "name": "Lisinopril",
+      "category": "ACE Inhibitor",
+      "mechanism": "Inhibits angiotensin-converting enzyme"
+    },
+    "Ibuprofen": {
+      "name": "Ibuprofen",
+      "category": "NSAID",
+      "mechanism": "Non-selective COX inhibitor"
+    },
+    "Ciprofloxacin": {
+      "name": "Ciprofloxacin",
+      "category": "Fluoroquinolone",
+      "mechanism": "DNA gyrase inhibitor"
+    },
+    "Prednisolone": {
+      "name": "Prednisolone",
+      "category": "Corticosteroid",
+      "mechanism": "Glucocorticoid receptor agonist"
+    },
+    "Salbutamol": {
+      "name": "Salbutamol",
+      "category": "Bronchodilator",
+      "mechanism": "\u03b22-adrenergic receptor agonist"
+    },
+    "Furosemide": {
+      "name": "Furosemide",
+      "category": "Loop Diuretic",
+      "mechanism": "Na-K-2Cl cotransporter inhibitor"
+    }
+  },
+  "quizzes": {
+    "anatomy": {
+      "questions": [
+        {
+          "id": 1,
+          "type": "mcq",
+          "question": "Which muscle is the primary muscle of inspiration?",
+          "options": [
+            "External intercostals",
+            "Diaphragm",
+            "Internal intercostals",
+            "Rectus abdominis"
+          ],
+          "correct": 1,
+          "explanation": "The diaphragm is the primary muscle of respiration, innervated by the phrenic nerve (C3-C5)."
+        },
+        {
+          "id": 2,
+          "type": "mcq",
+          "question": "The Circle of Willis connects which arterial systems?",
+          "options": [
+            "External and internal carotid",
+            "Internal carotid and vertebrobasilar",
+            "Subclavian and carotid",
+            "Aorta and subclavian"
+          ],
+          "correct": 1,
+          "explanation": "The Circle of Willis connects the anterior (internal carotid) and posterior (vertebrobasilar) cerebral circulations."
+        },
+        {
+          "id": 3,
+          "type": "truefalse",
+          "question": "The right recurrent laryngeal nerve loops around the subclavian artery.",
+          "correct": true,
+          "explanation": "The right RLN loops around the right subclavian artery, while the left loops around the aortic arch."
+        },
+        {
+          "id": 4,
+          "type": "mcq",
+          "question": "Which structure passes through the foramen magnum?",
+          "options": [
+            "Spinal cord",
+            "Internal carotid artery",
+            "Vagus nerve",
+            "Middle meningeal artery"
+          ],
+          "correct": 0,
+          "explanation": "The foramen magnum transmits the spinal cord/medulla junction, vertebral arteries, and spinal accessory nerves."
+        }
+      ]
+    },
+    "pharmacology": {
+      "questions": [
+        {
+          "id": 5,
+          "type": "mcq",
+          "question": "Which drug is a reversible acetylcholinesterase inhibitor used in Alzheimer's?",
+          "options": [
+            "Atropine",
+            "Donepezil",
+            "Neostigmine",
+            "Scopolamine"
+          ],
+          "correct": 1,
+          "explanation": "Donepezil is a centrally-acting reversible AChE inhibitor used in mild-moderate Alzheimer's disease."
+        },
+        {
+          "id": 6,
+          "type": "mcq",
+          "question": "What is the mechanism of action of Omeprazole?",
+          "options": [
+            "H2 receptor blockade",
+            "Irreversible H+/K+ ATPase inhibition",
+            "Prostaglandin analog",
+            "Antacid neutralization"
+          ],
+          "correct": 1,
+          "explanation": "Omeprazole is a proton pump inhibitor that irreversibly blocks H+/K+ ATPase in parietal cells."
+        },
+        {
+          "id": 7,
+          "type": "truefalse",
+          "question": "Metformin works by increasing insulin secretion from pancreatic beta cells.",
+          "correct": false,
+          "explanation": "Metformin reduces hepatic glucose production and increases insulin sensitivity. It does NOT increase insulin secretion."
+        }
+      ]
+    },
+    "pathology": {
+      "questions": [
+        {
+          "id": 8,
+          "type": "mcq",
+          "question": "Reed-Sternberg cells are characteristic of which lymphoma?",
+          "options": [
+            "Burkitt lymphoma",
+            "Hodgkin lymphoma",
+            "Follicular lymphoma",
+            "Mantle cell lymphoma"
+          ],
+          "correct": 1,
+          "explanation": "Reed-Sternberg cells (owl-eye appearance) are the hallmark of classical Hodgkin lymphoma."
+        },
+        {
+          "id": 9,
+          "type": "mcq",
+          "question": "Which type of necrosis is seen in TB?",
+          "options": [
+            "Coagulative",
+            "Liquefactive",
+            "Caseous",
+            "Fat"
+          ],
+          "correct": 2,
+          "explanation": "Caseous (cheese-like) necrosis is characteristic of tuberculosis and other granulomatous diseases."
+        },
+        {
+          "id": 10,
+          "type": "truefalse",
+          "question": "Apoptosis triggers an inflammatory response.",
+          "correct": false,
+          "explanation": "Apoptosis is programmed cell death WITHOUT inflammation, unlike necrosis which triggers inflammation."
+        }
+      ]
+    },
+    "physiology": {
+      "questions": [
+        {
+          "id": 11,
+          "type": "mcq",
+          "question": "Where is ADH primarily produced?",
+          "options": [
+            "Anterior pituitary",
+            "Hypothalamus",
+            "Posterior pituitary",
+            "Adrenal cortex"
+          ],
+          "correct": 1,
+          "explanation": "ADH is produced in the supraoptic nucleus of the hypothalamus and released from the posterior pituitary."
+        },
+        {
+          "id": 12,
+          "type": "mcq",
+          "question": "What is the normal resting membrane potential of a neuron?",
+          "options": [
+            "-40 mV",
+            "-70 mV",
+            "-90 mV",
+            "0 mV"
+          ],
+          "correct": 1,
+          "explanation": "The resting membrane potential of a typical neuron is approximately -70 mV."
+        }
+      ]
+    }
+  },
+  "badges": {
+    "1": {
+      "id": "1",
+      "name": "Anatomy Expert",
+      "icon": "\ud83e\uddb4",
+      "description": "Score >85% in Anatomy assessments",
+      "earned": false,
+      "date": "2025-11-15"
+    },
+    "2": {
+      "id": "2",
+      "name": "Pharmacology Master",
+      "icon": "\ud83d\udc8a",
+      "description": "Complete all Pharmacology modules",
+      "earned": false,
+      "progress": 65
+    },
+    "3": {
+      "id": "3",
+      "name": "Diagnostic Genius",
+      "icon": "\ud83d\udd2c",
+      "description": "Correctly diagnose 20 patient cases",
+      "earned": false,
+      "date": "2025-12-01"
+    },
+    "4": {
+      "id": "4",
+      "name": "Clinical Detective",
+      "icon": "\ud83d\udd75\ufe0f",
+      "description": "Score >90% in 5 clinical simulations",
+      "earned": false,
+      "progress": 40
+    },
+    "5": {
+      "id": "5",
+      "name": "Study Streak Champion",
+      "icon": "\ud83d\udd25",
+      "description": "Maintain a 30-day study streak",
+      "earned": false,
+      "progress": 50
+    },
+    "6": {
+      "id": "6",
+      "name": "Quiz Master",
+      "icon": "\ud83c\udfc6",
+      "description": "Answer 500 quiz questions correctly",
+      "earned": false,
+      "date": "2025-10-20"
+    },
+    "7": {
+      "id": "7",
+      "name": "Research Scholar",
+      "icon": "\ud83d\udcda",
+      "description": "Read 50 research papers",
+      "earned": false,
+      "progress": 30
+    },
+    "8": {
+      "id": "8",
+      "name": "First Responder",
+      "icon": "\ud83d\ude91",
+      "description": "Complete emergency medicine module",
+      "earned": false,
+      "date": "2026-01-05"
+    },
+    "9": {
+      "id": "9",
+      "name": "Team Player",
+      "icon": "\ud83e\udd1d",
+      "description": "Participate in 10 group study sessions",
+      "earned": false,
+      "progress": 70
+    },
+    "10": {
+      "id": "10",
+      "name": "Night Owl",
+      "icon": "\ud83e\udd89",
+      "description": "Study for 100 hours after midnight",
+      "earned": false,
+      "progress": 85
+    }
+  },
+  "users": {
+    "mock-user-sarah-meduverse-edu": {
+      "xp": 1070,
+      "uid": "mock-user-sarah-meduverse-edu",
+      "role": "Student",
+      "full_name": "sarah",
+      "university": "acharya",
+      "year_of_study": "4",
+      "level": 4,
+      "performance_score": 75
+    }
+  },
+  "progress": {
+    "mock-user-sarah-meduverse-edu": {
+      "study_hours": 0,
+      "cases_solved": 6,
+      "questions_attempted": 14,
+      "mastered_topics": 0,
+      "subject_scores": {
+        "endocrinology": 100,
+        "pulmonology": 100,
+        "cardiovascular": 57,
+        "medicine": 0,
+        "neurology": 43
+      }
+    }
+  },
+  "case_attempts": {
+    "56f86715-754c-44f8-be9f-11f1e7396e75": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "42645f40-bd73-40e8-a28e-61ebc306ce61",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Acute Myocardial Infarction",
+        "acceptable_diagnoses": [
+          "Acute Coronary Syndrome",
+          "Unstable Angina"
+        ],
+        "demographics": {
+          "age": 62,
+          "sex": "Female"
+        },
+        "chief_complaint": "Severe chest pain radiating to the left arm.",
+        "hpi": "A 62-year-old female with a history of hypertension and obesity presents to the emergency department with severe, crushing chest pain that began abruptly while she was watching television. The pain is associated with profuse sweating and a feeling of impending doom. She denies any shortness of breath but reports nausea. The pain radiates to her left arm and jaw.",
+        "pmh": [
+          "Hypertension",
+          "Obesity"
+        ],
+        "medications": [
+          "Lisinopril",
+          "Metformin"
+        ],
+        "allergies": [
+          "None"
+        ],
+        "social_history": "Non-smoker, occasional alcohol use, lives alone.",
+        "vitals": {
+          "bp": "150/90",
+          "hr": 102,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 94
+        },
+        "physical_exam_findings": [
+          "Diaphoretic appearance",
+          "Heart sounds normal",
+          "No murmurs or gallops noted",
+          "Chest tenderness on palpation"
+        ],
+        "test_bank": {
+          "Troponin": "Elevated",
+          "ECG": "ST elevation in leads II, III, and aVF",
+          "cbc": "Unremarkable.",
+          "cardiogram": "ST elevation in leads II, III, and aVF.",
+          "Echocaridography": "Echocardiography: Left ventricular function is moderately impaired with regional wall motion abnormalities noted in the inferior wall. No significant valvular abnormalities observed."
+        },
+        "teaching_points": [
+          "Recognize classic symptoms of myocardial infarction",
+          "Importance of early ECG in chest pain patients",
+          "Management of acute myocardial infarction includes antiplatelet therapy and reperfusion strategies"
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 62,
+          "sex": "Female"
+        },
+        "chief_complaint": "Severe chest pain radiating to the left arm.",
+        "initial_vitals": {
+          "bp": "150/90",
+          "hr": 102,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 94
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [
+        "cbc",
+        "ECG",
+        "cardiogram",
+        "Echocaridography"
+      ],
+      "messages": [
+        {
+          "sender": "user",
+          "text": "from how many days are you experiencing this?"
+        },
+        {
+          "sender": "patient",
+          "text": "It just started today. I was watching television when the pain hit me out of nowhere."
+        },
+        {
+          "sender": "user",
+          "text": "does your thumb hurt?"
+        },
+        {
+          "sender": "patient",
+          "text": "No, my thumb doesn't hurt. It's mostly just this severe pain in my chest, and it radiates to my left arm."
+        },
+        {
+          "sender": "user",
+          "text": "what did you have today?"
+        },
+        {
+          "sender": "patient",
+          "text": "I had a light breakfast this morning, just some toast and a cup of coffee. I didn't eat much after that because the pain started shortly after. I wasn't really feeling up to it."
+        },
+        {
+          "sender": "user",
+          "text": "seems like you have a block in heart , causing cardiac arrest lets , have tests done quickly"
+        },
+        {
+          "sender": "patient",
+          "text": "Oh no, that sounds serious. I just want to understand what's happening. What kind of tests are you going to do? I've been really scared since the pain started."
+        }
+      ],
+      "diagnosis_submitted": "you have blocked ventricle it needs to be operated and a stunt needs to be added by angiogram",
+      "created_at": "2026-07-10T20:03:07.510633",
+      "is_correct": false,
+      "correct_diagnosis": "Acute Myocardial Infarction",
+      "scores": {
+        "accuracy": 0,
+        "total": 0
+      },
+      "feedback": {
+        "explanation": "The student's diagnosis mentions a 'blocked ventricle' and suggests surgical intervention, which is not a standard term in medical practice. While the general concept relates to cardiac issues that could align with Acute Coronary Syndrome or Unstable Angina, the terminology and phrasing used by the student are not precise or medically accurate. Therefore, the diagnosis is partially correct but lacks clarity.",
+        "teaching_points": [
+          "Classic ACS presents with pressure-like chest pain radiating to the left arm or jaw.",
+          "Diaphoresis and nausea are common autonomic symptoms associated with MI.",
+          "Immediate ECG and troponin testing are critical to rule in/out STEMI/NSTEMI.",
+          "Always consider life-threatening differentials like aortic dissection and pulmonary embolism."
+        ]
+      }
+    },
+    "90a27da1-4e21-48e6-90ef-7235a246e6fe": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "e6360f63-1413-4fef-a55e-86449f2ab8a1",
+      "mode": "template_guided",
+      "public_presentation": {
+        "demographics": {
+          "age": 29,
+          "sex": "Female"
+        },
+        "chief_complaint": "Coughing up greenish sputum and difficulty breathing.",
+        "initial_vitals": {
+          "bp": "120/80",
+          "hr": 102,
+          "rr": 22,
+          "temp": 102.5,
+          "spo2": 92
+        }
+      },
+      "status": "abandoned",
+      "ordered_tests": [],
+      "messages": [],
+      "diagnosis_submitted": null,
+      "created_at": "2026-07-10T20:25:35.374477"
+    },
+    "51ff20bb-6210-4a09-89ce-6a54ed4f92d6": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "42645f40-bd73-40e8-a28e-61ebc306ce61",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Acute Myocardial Infarction (NSTEMI)",
+        "acceptable_diagnoses": [
+          "Acute Myocardial Infarction (STEMI)",
+          "Unstable Angina"
+        ],
+        "demographics": {
+          "age": 62,
+          "sex": "Female"
+        },
+        "chief_complaint": "Chest pain and sweating.",
+        "hpi": "A 62-year-old female presents to the emergency department with severe pressure-like chest pain that started 30 minutes ago. The pain radiates to her left arm and jaw. She feels lightheaded and has been sweating profusely. She has been under increased stress at work recently.",
+        "pmh": [
+          "Hypertension",
+          "Hyperlipidemia"
+        ],
+        "medications": [
+          "Lisinopril",
+          "Atorvastatin"
+        ],
+        "allergies": [
+          "None"
+        ],
+        "social_history": "The patient is a non-smoker and exercises occasionally. She has a sedentary job and has been under stress due to work demands.",
+        "vitals": {
+          "bp": "150/90",
+          "hr": 95,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 97
+        },
+        "physical_exam_findings": [
+          "Diaphoretic appearance",
+          "Mild tachycardia",
+          "Blood pressure elevated",
+          "Normal lung sounds"
+        ],
+        "test_bank": {
+          "Troponin I": "0.15 ng/mL",
+          "ECG": "ST depression in leads II, III, and aVF"
+        },
+        "teaching_points": [
+          "Classic presentation of myocardial infarction includes chest pain with radiation.",
+          "Diaphoresis is a common physical finding in acute coronary syndrome.",
+          "Elevated troponin levels confirm myocardial injury.",
+          "ECG changes are critical for diagnosis in acute chest pain scenarios."
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 62,
+          "sex": "Female"
+        },
+        "chief_complaint": "Chest pain and sweating.",
+        "initial_vitals": {
+          "bp": "150/90",
+          "hr": 95,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 97
+        }
+      },
+      "status": "abandoned",
+      "ordered_tests": [],
+      "messages": [],
+      "diagnosis_submitted": null,
+      "created_at": "2026-07-10T20:47:19.787444"
+    },
+    "d0c3c1b5-dcc9-41f7-a82f-1b449a46ba3e": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "654a0ac8-1a33-4091-84b0-3fc2ced9234b",
+      "mode": "template_guided",
+      "public_presentation": {
+        "demographics": {
+          "age": 22,
+          "sex": "Female"
+        },
+        "chief_complaint": "Severe abdominal pain and excessive thirst.",
+        "initial_vitals": {
+          "bp": "90/60",
+          "hr": 120,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 95
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [],
+      "messages": [],
+      "diagnosis_submitted": "fine",
+      "created_at": "2026-07-10T20:47:35.862462",
+      "is_correct": true,
+      "correct_diagnosis": "",
+      "scores": {
+        "accuracy": 100,
+        "total": 100
+      },
+      "feedback": {
+        "explanation": "",
+        "teaching_points": [
+          "DKA classically presents with a triad of hyperglycemia, ketosis, and metabolic acidosis.",
+          "Abdominal pain and nausea are common and can mimic acute abdomen (surgical conditions).",
+          "Kussmaul respirations are a compensatory mechanism to blow off CO2 in the setting of severe metabolic acidosis.",
+          "Fluid resuscitation and IV insulin are the cornerstones of acute management."
+        ]
+      }
+    },
+    "3bf34402-2228-4e62-9ae3-5fb9015f3fa3": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "42645f40-bd73-40e8-a28e-61ebc306ce61",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Acute Myocardial Infarction",
+        "acceptable_diagnoses": [
+          "NSTEMI",
+          "STEMI"
+        ],
+        "demographics": {
+          "age": 58,
+          "sex": "Female"
+        },
+        "chief_complaint": "Severe chest pain and sweating",
+        "hpi": "A 58-year-old female presents to the emergency department with a sudden onset of severe, crushing chest pain that began approximately 30 minutes ago while she was watching television. The pain radiates to her left arm and jaw, accompanied by profuse sweating. She describes the pain as a 'heavy weight' on her chest. She denies any shortness of breath, nausea, or vomiting.",
+        "pmh": [
+          "Hypertension",
+          "Hyperlipidemia"
+        ],
+        "medications": [
+          "Lisinopril",
+          "Atorvastatin"
+        ],
+        "allergies": [
+          "None"
+        ],
+        "social_history": "The patient is a non-smoker, lives alone, and has a sedentary lifestyle. She does not consume alcohol.",
+        "vitals": {
+          "bp": "150/90",
+          "hr": 98,
+          "rr": 18,
+          "temp": 98.6,
+          "spo2": 96
+        },
+        "physical_exam_findings": [
+          "Diaphoretic appearance",
+          "Heart auscultation reveals a regular rhythm with no murmurs",
+          "Chest tenderness on palpation"
+        ],
+        "test_bank": {
+          "Troponin I": "Elevated",
+          "ECG": "ST elevation in leads II, III, aVF",
+          "Troponin": "Elevated",
+          "CXR": "Unremarkable.",
+          "BMP": "Normal BMP results.",
+          "CBC": "Unremarkable."
+        },
+        "teaching_points": [
+          "Recognize the classic presentation of acute myocardial infarction.",
+          "Understand the importance of prompt ECG and troponin testing in diagnosis.",
+          "Identify risk factors for myocardial infarction in patients."
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 58,
+          "sex": "Female"
+        },
+        "chief_complaint": "Severe chest pain and sweating",
+        "initial_vitals": {
+          "bp": "150/90",
+          "hr": 98,
+          "rr": 18,
+          "temp": 98.6,
+          "spo2": 96
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [
+        "ECG",
+        "Troponin",
+        "CXR",
+        "BMP",
+        "CBC"
+      ],
+      "messages": [
+        {
+          "sender": "user",
+          "text": "since how long?"
+        },
+        {
+          "sender": "patient",
+          "text": "The severe chest pain started about 30 minutes ago while I was watching television."
+        },
+        {
+          "sender": "user",
+          "text": "what did you have?"
+        },
+        {
+          "sender": "patient",
+          "text": "I was just watching television when the chest pain started. It felt sudden and really intense."
+        },
+        {
+          "sender": "user",
+          "text": "did you eat something before?"
+        },
+        {
+          "sender": "patient",
+          "text": "No, I hadn't eaten anything before the chest pain started. I was just sitting there watching TV."
+        }
+      ],
+      "diagnosis_submitted": "inferior stemi ",
+      "created_at": "2026-07-10T22:26:46.899209",
+      "is_correct": true,
+      "correct_diagnosis": "Acute Myocardial Infarction",
+      "scores": {
+        "accuracy": 100,
+        "total": 100
+      },
+      "feedback": {
+        "explanation": "",
+        "teaching_points": [
+          "Classic ACS presents with pressure-like chest pain radiating to the left arm or jaw.",
+          "Diaphoresis and nausea are common autonomic symptoms associated with MI.",
+          "Immediate ECG and troponin testing are critical to rule in/out STEMI/NSTEMI.",
+          "Always consider life-threatening differentials like aortic dissection and pulmonary embolism."
+        ]
+      }
+    },
+    "d2b79b5d-4edb-40ac-be17-5e2b68527a81": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "42645f40-bd73-40e8-a28e-61ebc306ce61",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Acute Myocardial Infarction",
+        "acceptable_diagnoses": [
+          "NSTEMI",
+          "STEMI"
+        ],
+        "demographics": {
+          "age": 54,
+          "sex": "Female"
+        },
+        "chief_complaint": "Intense chest pain that started suddenly.",
+        "hpi": "A 54-year-old female presents with severe, crushing chest pain that began 30 minutes ago while she was watching television. The pain radiates to her left arm and jaw, and she reports excessive sweating. She has a history of hypertension and hyperlipidemia.",
+        "pmh": [
+          "Hypertension",
+          "Hyperlipidemia"
+        ],
+        "medications": [
+          "Lisinopril",
+          "Atorvastatin"
+        ],
+        "allergies": [
+          "None"
+        ],
+        "social_history": "Non-smoker, minimal alcohol use, sedentary lifestyle.",
+        "vitals": {
+          "bp": "150/90",
+          "hr": 102,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 97
+        },
+        "physical_exam_findings": [
+          "Diaphoretic",
+          "Blood pressure elevated",
+          "Tachycardic"
+        ],
+        "test_bank": {
+          "Troponin": "Elevated",
+          "ECG": "ST segment depression in leads II, III, and aVF",
+          "CBC": "Unremarkable.",
+          "BMP": "Unremarkable.",
+          "PTT": "Normal PTT.",
+          "CXR": "Unremarkable.",
+          "POCUS": "Unremarkable."
+        },
+        "teaching_points": [
+          "Recognize the classic presentation of chest pain in myocardial infarction.",
+          "Understand the importance of rapid ECG and troponin testing.",
+          "Identify risk factors such as hypertension and hyperlipidemia that contribute to cardiovascular disease."
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 54,
+          "sex": "Female"
+        },
+        "chief_complaint": "Intense chest pain that started suddenly.",
+        "initial_vitals": {
+          "bp": "150/90",
+          "hr": 102,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 97
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [
+        "ECG",
+        "CBC",
+        "troponin",
+        "BMP",
+        "PTT",
+        "CXR",
+        "POCUS"
+      ],
+      "messages": [
+        {
+          "sender": "user",
+          "text": "from when do yu have the pain?"
+        },
+        {
+          "sender": "patient",
+          "text": "The chest pain started about 30 minutes ago while I was just watching television. It came on suddenly and feels really intense."
+        },
+        {
+          "sender": "user",
+          "text": "what did you eat?"
+        },
+        {
+          "sender": "patient",
+          "text": "I haven't eaten anything in the last few hours. I was just sitting on the couch watching TV before the pain started."
+        },
+        {
+          "sender": "user",
+          "text": "any history of heart disease in family?"
+        },
+        {
+          "sender": "patient",
+          "text": "Yes, my father had heart disease, and he had a heart attack when he was in his early sixties. My mother also had high blood pressure."
+        }
+      ],
+      "diagnosis_submitted": "N STEMI",
+      "created_at": "2026-07-10T22:35:02.670275",
+      "is_correct": true,
+      "correct_diagnosis": "Acute Myocardial Infarction",
+      "scores": {
+        "accuracy": 100,
+        "total": 100
+      },
+      "feedback": {
+        "explanation": "",
+        "teaching_points": [
+          "Classic ACS presents with pressure-like chest pain radiating to the left arm or jaw.",
+          "Diaphoresis and nausea are common autonomic symptoms associated with MI.",
+          "Immediate ECG and troponin testing are critical to rule in/out STEMI/NSTEMI.",
+          "Always consider life-threatening differentials like aortic dissection and pulmonary embolism."
+        ]
+      }
+    },
+    "ba6319ef-0dc5-437b-a454-0408872a5126": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "654a0ac8-1a33-4091-84b0-3fc2ced9234b",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Diabetic Ketoacidosis",
+        "acceptable_diagnoses": [
+          "Type 1 Diabetes",
+          "Diabetic Ketoacidosis",
+          "Hyperglycemic Hyperosmolar State"
+        ],
+        "demographics": {
+          "age": 28,
+          "sex": "Female"
+        },
+        "chief_complaint": "Severe abdominal pain and excessive thirst.",
+        "hpi": "A 28-year-old female with a history of recent viral illness presents with complaints of severe abdominal pain, persistent nausea, and vomiting for the past 24 hours. She reports feeling excessively thirsty and has been urinating frequently. Her symptoms have progressively worsened, and she now feels confused.",
+        "pmh": [
+          "Recent viral illness"
+        ],
+        "medications": [
+          "None"
+        ],
+        "allergies": [
+          "None"
+        ],
+        "social_history": "Non-smoker, occasional alcohol use, works as a graphic designer.",
+        "vitals": {
+          "bp": "90/60",
+          "hr": 124,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 95
+        },
+        "physical_exam_findings": [
+          "Dry mucous membranes",
+          "Tachycardia",
+          "Abdominal tenderness",
+          "Kussmaul respirations"
+        ],
+        "test_bank": {
+          "Blood Glucose": "450 mg/dL",
+          "Arterial Blood Gas": "pH 7.2, HCO3 15 mEq/L",
+          "Urine Ketones": "Positive",
+          "VBG": "pH 7.2, pCO2 30 mmHg, HCO3 15 mEq/L",
+          "BMP": "Electrolytes: Na 135 mEq/L, K 5.8 mEq/L, Cl 100 mEq/L, CO2 15 mEq/L, Glucose 450 mg/dL, BUN 30 mg/dL, Creatinine 1.2 mg/dL.",
+          "glucose": "450 mg/dL",
+          "start iv insulin infusion": "Normal result.",
+          "aggresive fluid resuscitation": "Normal result."
+        },
+        "teaching_points": [
+          "Recognize the signs of diabetic ketoacidosis, including polyuria, polydipsia, and altered mental status.",
+          "Understand the importance of identifying Kussmaul respirations as a compensatory mechanism for metabolic acidosis.",
+          "Know the diagnostic criteria for hyperglycemia and metabolic acidosis in the context of diabetes."
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 28,
+          "sex": "Female"
+        },
+        "chief_complaint": "Severe abdominal pain and excessive thirst.",
+        "initial_vitals": {
+          "bp": "90/60",
+          "hr": 124,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 95
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [
+        "VBG",
+        "BMP",
+        "glucose",
+        "start iv insulin infusion",
+        "aggresive fluid resuscitation"
+      ],
+      "messages": [
+        {
+          "sender": "user",
+          "text": "since when?"
+        },
+        {
+          "sender": "patient",
+          "text": "I've been feeling this way for about 24 hours now. It started with severe abdominal pain, and I've also been feeling really nauseous and vomiting."
+        },
+        {
+          "sender": "user",
+          "text": "seems like DKA"
+        },
+        {
+          "sender": "patient",
+          "text": "I\u2019m not sure what that means, doctor. I just know I\u2019ve been feeling really awful with this pain and nausea. It\u2019s hard to focus on anything else. Can you help me?"
+        }
+      ],
+      "diagnosis_submitted": "diabetic ketoacidosis",
+      "created_at": "2026-07-10T22:46:10.324063",
+      "is_correct": true,
+      "correct_diagnosis": "Diabetic Ketoacidosis",
+      "scores": {
+        "accuracy": 100,
+        "total": 100
+      },
+      "feedback": {
+        "explanation": "",
+        "teaching_points": [
+          "DKA classically presents with a triad of hyperglycemia, ketosis, and metabolic acidosis.",
+          "Abdominal pain and nausea are common and can mimic acute abdomen (surgical conditions).",
+          "Kussmaul respirations are a compensatory mechanism to blow off CO2 in the setting of severe metabolic acidosis.",
+          "Fluid resuscitation and IV insulin are the cornerstones of acute management."
+        ]
+      }
+    },
+    "0469f940-ea4d-48e2-b2b1-216b2cde3a3a": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "42645f40-bd73-40e8-a28e-61ebc306ce61",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Acute Myocardial Infarction (NSTEMI)",
+        "acceptable_diagnoses": [
+          "Acute Myocardial Infarction (STEMI)",
+          "Unstable Angina"
+        ],
+        "demographics": {
+          "age": 62,
+          "sex": "Female"
+        },
+        "chief_complaint": "Severe chest pain radiating to the left arm",
+        "hpi": "A 62-year-old female presents to the emergency department with a 45-minute history of severe chest pain described as a heavy pressure. The pain started while she was sitting at home and has since radiated to her left arm. She reports feeling very sweaty and anxious.",
+        "pmh": [
+          "Hypertension",
+          "Hyperlipidemia"
+        ],
+        "medications": [
+          "Lisinopril",
+          "Atorvastatin"
+        ],
+        "allergies": [
+          "None"
+        ],
+        "social_history": "Non-smoker, occasionally drinks alcohol, sedentary lifestyle.",
+        "vitals": {
+          "bp": "150/90",
+          "hr": 95,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 97
+        },
+        "physical_exam_findings": [
+          "Diaphoretic",
+          "Heart sounds normal",
+          "No jugular venous distension",
+          "No peripheral edema"
+        ],
+        "test_bank": {
+          "Troponin I": "0.8 ng/mL",
+          "ECG": "Non-ST elevation with T-wave inversions"
+        },
+        "teaching_points": [
+          "Acute myocardial infarction can present with atypical symptoms, especially in women.",
+          "Early recognition and treatment of myocardial infarction is critical for reducing morbidity and mortality.",
+          "Diaphoresis is a common symptom of myocardial infarction and should be noted during patient assessment."
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 62,
+          "sex": "Female"
+        },
+        "chief_complaint": "Severe chest pain radiating to the left arm",
+        "initial_vitals": {
+          "bp": "150/90",
+          "hr": 95,
+          "rr": 22,
+          "temp": 98.6,
+          "spo2": 97
+        }
+      },
+      "status": "abandoned",
+      "ordered_tests": [],
+      "messages": [],
+      "diagnosis_submitted": null,
+      "created_at": "2026-07-10T22:51:29.060183"
+    },
+    "f972321d-15c9-4cb9-af57-03e80fdecc77": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "e6360f63-1413-4fef-a55e-86449f2ab8a1",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Bacterial pneumonia",
+        "acceptable_diagnoses": [
+          "Viral pneumonia",
+          "Acute bronchitis",
+          "COPD exacerbation"
+        ],
+        "demographics": {
+          "age": 34,
+          "sex": "Female"
+        },
+        "chief_complaint": "I've been feeling feverish and have this awful cough.",
+        "hpi": "A 34-year-old female presents with a 3-day history of fever, chills, and a cough that produces yellow-green sputum. She also reports pleuritic chest pain that worsens with deep breathing and shortness of breath, especially during exertion. She denies any travel history or recent sick contacts.",
+        "pmh": [
+          "Asthma"
+        ],
+        "medications": [
+          "Albuterol"
+        ],
+        "allergies": [
+          "Penicillin"
+        ],
+        "social_history": "Non-smoker, works as a teacher, no recent travel.",
+        "vitals": {
+          "bp": "120/80",
+          "hr": 102,
+          "rr": 22,
+          "temp": 101.5,
+          "spo2": 92
+        },
+        "physical_exam_findings": [
+          "Decreased breath sounds on the right side",
+          "Crackles heard on auscultation",
+          "Tachycardia"
+        ],
+        "test_bank": {
+          "Chest X-ray": "Right lower lobe consolidation",
+          "CBC": "WBC: 14,500 /\u00b5L (elevated), Hemoglobin: 13.2 g/dL, Hematocrit: 40%, Platelets: 250,000 /\u00b5L.",
+          "CXR": "Right lower lobe consolidation.",
+          "PCR": "Normal result."
+        },
+        "teaching_points": [
+          "Bacterial pneumonia commonly presents with fever, cough, pleuritic chest pain, and respiratory distress.",
+          "Chest X-ray is essential for diagnosing pneumonia and assessing for consolidation.",
+          "Treatment typically involves antibiotics and supportive care."
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 34,
+          "sex": "Female"
+        },
+        "chief_complaint": "I've been feeling feverish and have this awful cough.",
+        "initial_vitals": {
+          "bp": "120/80",
+          "hr": 102,
+          "rr": 22,
+          "temp": 101.5,
+          "spo2": 92
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [
+        "CBC",
+        "CXR",
+        "PCR"
+      ],
+      "messages": [
+        {
+          "sender": "user",
+          "text": "from how long?"
+        },
+        {
+          "sender": "patient",
+          "text": "I've been feeling this way for about three days now. It started with a fever and chills, and then I developed this awful cough."
+        },
+        {
+          "sender": "user",
+          "text": "did you take any medication from three days for the same?"
+        },
+        {
+          "sender": "patient",
+          "text": "I haven't taken any medication for this. I usually just use my Albuterol for my asthma, but I haven't felt the need to use it much with this cough."
+        },
+        {
+          "sender": "user",
+          "text": "ok, what did you have from three days?"
+        },
+        {
+          "sender": "patient",
+          "text": "I started feeling feverish and having chills about three days ago. Then, I developed this awful cough that produces yellow-green mucus. It's been pretty uncomfortable, especially with the chest pain when I breathe deeply."
+        },
+        {
+          "sender": "user",
+          "text": "i mean what did you eat from three days?"
+        },
+        {
+          "sender": "patient",
+          "text": "Oh, I don't really remember everything I ate three days ago. But I do know that I had my usual meals. I think I had some cereal for breakfast, a sandwich for lunch, and maybe pasta for dinner. Nothing out of the ordinary, really."
+        }
+      ],
+      "diagnosis_submitted": "bacterial pneumonia",
+      "created_at": "2026-07-10T22:51:41.685286",
+      "is_correct": false,
+      "correct_diagnosis": "Bacterial pneumonia",
+      "scores": {
+        "accuracy": 0,
+        "total": 0
+      },
+      "feedback": {
+        "explanation": "Bacterial pneumonia is not medically synonymous with any of the acceptable diagnoses provided, which include viral pneumonia, acute bronchitis, and COPD exacerbation.",
+        "teaching_points": [
+          "Pleuritic chest pain and a productive cough are classic symptoms of pneumonia.",
+          "Physical exam often reveals focal crackles and bronchial breath sounds over the consolidated lobe.",
+          "A chest X-ray is the standard imaging modality to confirm the presence of an infiltrate."
+        ]
+      }
+    },
+    "283c6017-c999-4e3f-a189-f56b2b42cb13": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "e6360f63-1413-4fef-a55e-86449f2ab8a1",
+      "mode": "template_guided",
+      "public_presentation": {
+        "demographics": {
+          "age": 34,
+          "sex": "Female"
+        },
+        "chief_complaint": "I have a fever and a bad cough.",
+        "initial_vitals": {
+          "bp": "118/76",
+          "hr": 102,
+          "rr": 22,
+          "temp": 101.5,
+          "spo2": 94
+        }
+      },
+      "status": "abandoned",
+      "ordered_tests": [],
+      "messages": [],
+      "diagnosis_submitted": null,
+      "created_at": "2026-07-10T23:08:29.020210"
+    },
+    "f5c8eaaf-659a-4078-9ec7-a9d6ca341a6d": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "e6360f63-1413-4fef-a55e-86449f2ab8a1",
+      "mode": "template_guided",
+      "public_presentation": {
+        "demographics": {
+          "age": 34,
+          "sex": "Female"
+        },
+        "chief_complaint": "I've had a fever and a bad cough for the past two days.",
+        "initial_vitals": {
+          "bp": "120/80",
+          "hr": 101,
+          "rr": 22,
+          "temp": 102.4,
+          "spo2": 92
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [],
+      "messages": [],
+      "diagnosis_submitted": "none",
+      "created_at": "2026-07-10T23:08:41.375559",
+      "is_correct": true,
+      "correct_diagnosis": "",
+      "scores": {
+        "accuracy": 100,
+        "total": 100
+      },
+      "feedback": {
+        "explanation": "",
+        "teaching_points": [
+          "Pleuritic chest pain and a productive cough are classic symptoms of pneumonia.",
+          "Physical exam often reveals focal crackles and bronchial breath sounds over the consolidated lobe.",
+          "A chest X-ray is the standard imaging modality to confirm the presence of an infiltrate."
+        ]
+      }
+    },
+    "c6929d08-9b4e-4199-8c81-6486ca0b2856": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "random",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Ehlers-Danlos Syndrome (Hypermobility Type)",
+        "acceptable_diagnoses": [
+          "Marfan Syndrome",
+          "Osteogenesis Imperfecta",
+          "Joint Hypermobility Syndrome",
+          "Spondyloepiphyseal Dysplasia"
+        ],
+        "demographics": {
+          "age": 20,
+          "sex": "Female"
+        },
+        "chief_complaint": "Increased joint pain and frequent dislocations.",
+        "hpi": "The patient presents with a history of joint pain that has progressively worsened over the past year. She reports frequent dislocations, especially in her shoulders and knees, occurring with minimal trauma. She also mentions chronic fatigue, skin that bruises easily, and a history of hyperextensible skin. The patient is a dancer and has noticed that her flexibility has changed, causing concern for her performances.",
+        "pmh": [
+          "Chronic joint pain",
+          "Frequent dislocations"
+        ],
+        "medications": [
+          "Ibuprofen as needed for pain"
+        ],
+        "allergies": [
+          "None"
+        ],
+        "social_history": "The patient is a college student studying dance. She lives in a shared apartment and is active in dance classes and performances. There is a family history of joint issues, particularly in her mother.",
+        "vitals": {
+          "bp": "110/70",
+          "hr": 78,
+          "rr": 16,
+          "temp": 98.6,
+          "spo2": 98
+        },
+        "physical_exam_findings": [
+          "Joint hypermobility in multiple joints",
+          "Skin with increased elasticity",
+          "Mild bruising on upper arms and thighs",
+          "Normal neurological exam"
+        ],
+        "test_bank": {
+          "Genetic testing for EDS": "Pending",
+          "ESR": "ESR: 12 mm/hr (normal)",
+          "CRP": "CRP: 1.2 mg/dL (normal)",
+          "CBC": "CBC: WBC 6.5 x 10^9/L, Hemoglobin 13.8 g/dL, Hematocrit 41.0%, Platelets 250 x 10^9/L (normal).",
+          "ANA": "ANA: Negative",
+          "RF": "RF: Negative",
+          "Xray": "X-ray: No acute fractures or dislocations observed; joint spaces appear normal. Mild joint effusion noted in the left knee."
+        },
+        "teaching_points": [
+          "Ehlers-Danlos syndrome can present with joint hypermobility, skin changes, and a tendency for bruising. It's important to consider the patient's lifestyle and activities in the assessment of their symptoms.",
+          "Management includes physical therapy to improve stability around joints and pain management.",
+          "Genetic counseling may be beneficial for the patient and family given the hereditary nature of EDS."
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 20,
+          "sex": "Female"
+        },
+        "chief_complaint": "Increased joint pain and frequent dislocations.",
+        "initial_vitals": {
+          "bp": "110/70",
+          "hr": 78,
+          "rr": 16,
+          "temp": 98.6,
+          "spo2": 98
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [
+        "ESR",
+        "CRP",
+        "CBC",
+        "ANA",
+        "RF",
+        "Xray"
+      ],
+      "messages": [
+        {
+          "sender": "user",
+          "text": "how long ?"
+        },
+        {
+          "sender": "patient",
+          "text": "I've been experiencing increased joint pain and frequent dislocations for about a year now. It seems to be getting worse over time."
+        }
+      ],
+      "diagnosis_submitted": "hEDS or HSD",
+      "created_at": "2026-07-10T23:15:55.298212",
+      "is_correct": false,
+      "correct_diagnosis": "Ehlers-Danlos Syndrome (Hypermobility Type)",
+      "scores": {
+        "accuracy": 0,
+        "total": 0
+      },
+      "feedback": {
+        "explanation": "The student's diagnosis of 'heds or hsd' likely refers to Hypermobility Ehlers-Danlos Syndrome (hEDS) or Hypermobility Spectrum Disorder (HSD), which are related to Joint Hypermobility Syndrome, one of the acceptable diagnoses. While not directly listed, it is sufficiently related.",
+        "teaching_points": [
+          "Ehlers-Danlos syndrome can present with joint hypermobility, skin changes, and a tendency for bruising. It's important to consider the patient's lifestyle and activities in the assessment of their symptoms.",
+          "Management includes physical therapy to improve stability around joints and pain management.",
+          "Genetic counseling may be beneficial for the patient and family given the hereditary nature of EDS."
+        ]
+      }
+    },
+    "87440cc9-5413-4b25-8e24-2e1d731e060b": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "random",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Vasculitis associated with Polyarteritis Nodosa",
+        "acceptable_diagnoses": [
+          "Granulomatosis with polyangiitis",
+          "Microscopic polyangiitis",
+          "Churg-Strauss syndrome",
+          "Takayasu arteritis"
+        ],
+        "demographics": {
+          "age": 75,
+          "sex": "female"
+        },
+        "chief_complaint": "Unexplained fatigue and muscle pain",
+        "hpi": "A 75-year-old female presents with a two-month history of worsening fatigue, generalized muscle pain, and intermittent fever. She also reports a 10-pound weight loss and has noticed new onset of tender nodules on her thighs. She denies chest pain, shortness of breath, or joint swelling but mentions that her skin feels sensitive and painful in some areas. The patient has been increasingly weak and has difficulty climbing stairs.",
+        "pmh": [
+          "Hypertension",
+          "Osteoarthritis"
+        ],
+        "medications": [
+          "Lisinopril 20 mg daily",
+          "Acetaminophen as needed"
+        ],
+        "allergies": [
+          "No known drug allergies"
+        ],
+        "social_history": "Retired school teacher, lives alone, non-smoker, social drinker. Engages in moderate physical activity such as walking.",
+        "vitals": {
+          "bp": "130/85",
+          "hr": 78,
+          "rr": 16,
+          "temp": 99.1,
+          "spo2": 98
+        },
+        "physical_exam_findings": [
+          "Tender nodules on thighs",
+          "Mild muscle weakness",
+          "Fever of 99.1\u00b0F"
+        ],
+        "test_bank": {
+          "CBC": "Leukocytosis with elevated ESR",
+          "CRP": "Elevated",
+          "Anti-Nuclear Antibody": "Negative",
+          "CT Angiography": "Evidence of medium vessel inflammation"
+        },
+        "teaching_points": [
+          "Consider vasculitis in elderly patients presenting with unexplained systemic symptoms.",
+          "Polyarteritis Nodosa can present with skin findings and systemic signs like fever and weight loss.",
+          "Timely diagnosis and management of vasculitis are crucial to prevent complications."
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 75,
+          "sex": "female"
+        },
+        "chief_complaint": "Unexplained fatigue and muscle pain",
+        "initial_vitals": {
+          "bp": "130/85",
+          "hr": 78,
+          "rr": 16,
+          "temp": 99.1,
+          "spo2": 98
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [],
+      "messages": [
+        {
+          "sender": "user",
+          "text": "since when are you experincing this?"
+        },
+        {
+          "sender": "patient",
+          "text": "I've been feeling this way for about two months now. It started with just feeling more tired than usual, but it has gotten worse over time. I've also been having muscle pain and some fevers off and on."
+        },
+        {
+          "sender": "user",
+          "text": "what treatment did you take"
+        },
+        {
+          "sender": "patient",
+          "text": "I've mostly been taking acetaminophen when the pain gets really bad, but I haven't started any new treatments or medications for what I'm feeling. I've been trying to manage it on my own, but it hasn't helped much."
+        }
+      ],
+      "diagnosis_submitted": "muscle fatigue and failure",
+      "created_at": "2026-07-11T15:51:04.420233",
+      "is_correct": false,
+      "correct_diagnosis": "Vasculitis associated with Polyarteritis Nodosa",
+      "scores": {
+        "accuracy": 0,
+        "total": 0
+      },
+      "feedback": {
+        "explanation": "The student's diagnosis of 'muscle fatigue and failure' does not correspond to any of the acceptable diagnoses listed, which are specific types of vasculitis and do not directly relate to muscle fatigue.",
+        "teaching_points": [
+          "Consider vasculitis in elderly patients presenting with unexplained systemic symptoms.",
+          "Polyarteritis Nodosa can present with skin findings and systemic signs like fever and weight loss.",
+          "Timely diagnosis and management of vasculitis are crucial to prevent complications."
+        ]
+      }
+    },
+    "c994cb88-0fbd-4cb3-91aa-490e61250ad5": {
+      "userId": "mock-user-sarah-meduverse-edu",
+      "templateId": "random",
+      "mode": "template_guided",
+      "generated_case": {
+        "diagnosis": "Primary Hyperaldosteronism (Conn's Syndrome)",
+        "acceptable_diagnoses": [
+          "Secondary Hyperaldosteronism",
+          "Cushing's Syndrome",
+          "Renal Artery Stenosis"
+        ],
+        "demographics": {
+          "age": 47,
+          "sex": "female"
+        },
+        "chief_complaint": "Severe headache and muscle weakness.",
+        "hpi": "The patient is a 47-year-old female who presents with a 3-month history of recurrent severe headaches and episodic muscle weakness. She reports feeling fatigued and has experienced a few episodes of palpitations. She notes that her headaches have been progressively worsening and are often accompanied by nausea. She denies any recent weight changes or significant dietary alterations.",
+        "pmh": [
+          "Hypertension",
+          "Anxiety Disorder"
+        ],
+        "medications": [
+          "Lisinopril",
+          "Sertraline"
+        ],
+        "allergies": [
+          "None"
+        ],
+        "social_history": "Works as a teacher; denies tobacco use. Occasional alcohol use. Lives with husband and two children. No history of illicit drug use.",
+        "vitals": {
+          "bp": "160/100",
+          "hr": 88,
+          "rr": 16,
+          "temp": 98.6,
+          "spo2": 98
+        },
+        "physical_exam_findings": [
+          "Elevated blood pressure",
+          "No abdominal tenderness",
+          "Normal neurological examination",
+          "Mild muscle weakness in proximal upper and lower extremities"
+        ],
+        "test_bank": {
+          "Plasma aldosterone concentration": "high",
+          "Plasma renin activity": "low",
+          "CT abdomen": "adrenal adenoma",
+          "head ct": "Unremarkable.",
+          "MRI": "Unremarkable.",
+          "CTV": "Unremarkable.",
+          "LP": "Unremarkable.",
+          "CBC": "Unremarkable.",
+          "PTT": "Unremarkable."
+        },
+        "teaching_points": [
+          "Primary hyperaldosteronism is characterized by excessive secretion of aldosterone leading to hypertension and hypokalemia.",
+          "Confirmatory tests should include plasma aldosterone concentration and plasma renin activity.",
+          "CT imaging can help identify adrenal adenomas or hyperplasia in patients with suspected primary hyperaldosteronism."
+        ]
+      },
+      "public_presentation": {
+        "demographics": {
+          "age": 47,
+          "sex": "female"
+        },
+        "chief_complaint": "Severe headache and muscle weakness.",
+        "initial_vitals": {
+          "bp": "160/100",
+          "hr": 88,
+          "rr": 16,
+          "temp": 98.6,
+          "spo2": 98
+        }
+      },
+      "status": "completed",
+      "ordered_tests": [
+        "head ct",
+        "MRI",
+        "CTV",
+        "LP",
+        "CBC",
+        "PTT"
+      ],
+      "messages": [
+        {
+          "sender": "user",
+          "text": "hello"
+        },
+        {
+          "sender": "patient",
+          "text": "Hi, doctor. How can I help you today?"
+        },
+        {
+          "sender": "user",
+          "text": "tell me since how many days are you experiencing this pain"
+        },
+        {
+          "sender": "patient",
+          "text": "I've been dealing with these headaches for about three months now. They keep coming back, and they\u2019ve been getting worse lately."
+        },
+        {
+          "sender": "user",
+          "text": "and did youtake any treatment before?"
+        },
+        {
+          "sender": "patient",
+          "text": "I've mostly just been taking some over-the-counter pain relievers when the headaches get really bad. They help a little, but not much. I haven't seen anyone specifically for these headaches yet."
+        },
+        {
+          "sender": "user",
+          "text": "do you feel nausea?"
+        },
+        {
+          "sender": "patient",
+          "text": "Yes, I do feel nauseous sometimes, especially when the headaches get really bad. It's like the two go hand in hand."
+        },
+        {
+          "sender": "user",
+          "text": "does the head hurt completely or partial region?"
+        },
+        {
+          "sender": "patient",
+          "text": "The pain is mostly in the whole head, but I do notice that it tends to be more intense around my temples and the back of my head sometimes. It's kind of hard to pinpoint exactly, but it feels like a tight band around my head."
+        },
+        {
+          "sender": "user",
+          "text": "do your hands or fingers go numb when you experience the pain after a while /"
+        },
+        {
+          "sender": "patient",
+          "text": "No, I haven't noticed any numbness in my hands or fingers when the headaches start. It's mostly just the pain and nausea that I experience."
+        },
+        {
+          "sender": "user",
+          "text": "do you suffer from the headache everyday?"
+        },
+        {
+          "sender": "patient",
+          "text": "No, I don't have a headache every day, but they have been happening more frequently lately. It seems like I have a bad headache a few times a week, and when they do come, they can last for several hours. It's really frustrating."
+        },
+        {
+          "sender": "user",
+          "text": "any specific timing you get headaches?"
+        },
+        {
+          "sender": "patient",
+          "text": "I've noticed that the headaches can come at any time, but they often seem to hit in the late afternoon or early evening. It's especially tough after a long day at work. Sometimes, they can wake me up at night, which is really frustrating."
+        },
+        {
+          "sender": "user",
+          "text": "umm ok "
+        },
+        {
+          "sender": "patient",
+          "text": "Is there something specific you want to ask me about my headaches or how I've been feeling? I'm here to help."
+        }
+      ],
+      "diagnosis_submitted": "hyper acute vascular or SAH",
+      "created_at": "2026-07-31T20:58:32.360677",
+      "is_correct": false,
+      "correct_diagnosis": "Primary Hyperaldosteronism (Conn's Syndrome)",
+      "scores": {
+        "accuracy": 0,
+        "total": 0
+      },
+      "feedback": {
+        "explanation": "The student's diagnosis of 'hyper acute vascular or sah' refers to conditions related to subarachnoid hemorrhage (SAH) and vascular issues, which are not medically synonymous or related to any of the acceptable diagnoses listed, such as Secondary Hyperaldosteronism, Cushing's Syndrome, or Renal Artery Stenosis.",
+        "teaching_points": [
+          "Primary hyperaldosteronism is characterized by excessive secretion of aldosterone leading to hypertension and hypokalemia.",
+          "Confirmatory tests should include plasma aldosterone concentration and plasma renin activity.",
+          "CT imaging can help identify adrenal adenomas or hyperplasia in patients with suspected primary hyperaldosteronism."
+        ]
+      }
+    }
+  },
+  "notifications": {},
+  "case_templates": {
+    "42645f40-bd73-40e8-a28e-61ebc306ce61": {
+      "specialty": "Cardiology",
+      "disease_category": "Acute Coronary Syndrome",
+      "difficulty": "medium",
+      "core_pathology_description": "Patient experiencing an acute myocardial infarction (STEMI or NSTEMI) presenting with classic ischemic chest pain radiating to the left arm/jaw, associated with diaphoresis.",
+      "required_clinical_hallmarks": [
+        "crushing or pressure-like chest pain",
+        "radiation to jaw or left arm",
+        "diaphoresis (sweating)",
+        "elevated troponin levels",
+        "ECG changes (ST elevation or depression)"
+      ],
+      "acceptable_diagnoses": [
+        "Acute Coronary Syndrome",
+        "Myocardial Infarction",
+        "STEMI",
+        "NSTEMI",
+        "Heart Attack",
+        "ACS",
+        "Acute MI"
+      ],
+      "plausible_differentials": [
+        "GERD",
+        "Pulmonary Embolism",
+        "Costochondritis",
+        "Aortic Dissection"
+      ],
+      "variability_params": {
+        "age_range": [
+          45,
+          75
+        ],
+        "sex_options": [
+          "Male",
+          "Female"
+        ],
+        "comorbidity_pool": [
+          "Hypertension",
+          "Type 2 Diabetes",
+          "Smoking history",
+          "Obesity",
+          "Hyperlipidemia"
+        ],
+        "severity_levels": [
+          "moderate",
+          "severe"
+        ]
+      },
+      "teaching_points": [
+        "Classic ACS presents with pressure-like chest pain radiating to the left arm or jaw.",
+        "Diaphoresis and nausea are common autonomic symptoms associated with MI.",
+        "Immediate ECG and troponin testing are critical to rule in/out STEMI/NSTEMI.",
+        "Always consider life-threatening differentials like aortic dissection and pulmonary embolism."
+      ],
+      "id": "42645f40-bd73-40e8-a28e-61ebc306ce61"
+    },
+    "e6360f63-1413-4fef-a55e-86449f2ab8a1": {
+      "specialty": "Pulmonology",
+      "disease_category": "Community-Acquired Pneumonia",
+      "difficulty": "easy",
+      "core_pathology_description": "Patient presenting with acute onset of fever, productive cough with purulent sputum, pleuritic chest pain, and shortness of breath due to a bacterial lung infection.",
+      "required_clinical_hallmarks": [
+        "fever",
+        "productive cough",
+        "pleuritic chest pain (worse on deep breathing)",
+        "crackles/crepitations on auscultation",
+        "focal consolidation on chest X-ray"
+      ],
+      "acceptable_diagnoses": [
+        "Community-Acquired Pneumonia",
+        "Pneumonia",
+        "CAP",
+        "Bacterial Pneumonia",
+        "Lobar Pneumonia"
+      ],
+      "plausible_differentials": [
+        "Acute Bronchitis",
+        "Pulmonary Embolism",
+        "Congestive Heart Failure",
+        "Viral URI"
+      ],
+      "variability_params": {
+        "age_range": [
+          18,
+          65
+        ],
+        "sex_options": [
+          "Male",
+          "Female"
+        ],
+        "comorbidity_pool": [
+          "Asthma",
+          "Smoking history",
+          "None"
+        ],
+        "severity_levels": [
+          "mild",
+          "moderate"
+        ]
+      },
+      "teaching_points": [
+        "Pleuritic chest pain and a productive cough are classic symptoms of pneumonia.",
+        "Physical exam often reveals focal crackles and bronchial breath sounds over the consolidated lobe.",
+        "A chest X-ray is the standard imaging modality to confirm the presence of an infiltrate."
+      ],
+      "id": "e6360f63-1413-4fef-a55e-86449f2ab8a1"
+    },
+    "654a0ac8-1a33-4091-84b0-3fc2ced9234b": {
+      "specialty": "Endocrinology",
+      "disease_category": "Diabetic Ketoacidosis (DKA)",
+      "difficulty": "hard",
+      "core_pathology_description": "Patient with uncontrolled or newly diagnosed Type 1 Diabetes presenting with nausea, vomiting, abdominal pain, polyuria, polydipsia, and a fruity breath odor, progressing to altered mental status due to severe acidosis.",
+      "required_clinical_hallmarks": [
+        "polyuria and polydipsia",
+        "nausea and abdominal pain",
+        "Kussmaul respirations (deep, rapid breathing)",
+        "hyperglycemia (>250 mg/dL)",
+        "high anion gap metabolic acidosis",
+        "ketonemia or ketonuria"
+      ],
+      "acceptable_diagnoses": [
+        "Diabetic Ketoacidosis",
+        "DKA",
+        "Type 1 Diabetes with Ketoacidosis"
+      ],
+      "plausible_differentials": [
+        "Hyperosmolar Hyperglycemic State (HHS)",
+        "Acute Gastroenteritis",
+        "Appendicitis",
+        "Alcoholic Ketoacidosis"
+      ],
+      "variability_params": {
+        "age_range": [
+          12,
+          40
+        ],
+        "sex_options": [
+          "Male",
+          "Female"
+        ],
+        "comorbidity_pool": [
+          "Known Type 1 Diabetes",
+          "Recent viral illness",
+          "None (new onset)"
+        ],
+        "severity_levels": [
+          "moderate",
+          "severe"
+        ]
+      },
+      "teaching_points": [
+        "DKA classically presents with a triad of hyperglycemia, ketosis, and metabolic acidosis.",
+        "Abdominal pain and nausea are common and can mimic acute abdomen (surgical conditions).",
+        "Kussmaul respirations are a compensatory mechanism to blow off CO2 in the setting of severe metabolic acidosis.",
+        "Fluid resuscitation and IV insulin are the cornerstones of acute management."
+      ],
+      "id": "654a0ac8-1a33-4091-84b0-3fc2ced9234b"
+    },
+    "6dc51b96-88ff-4116-91b4-f3c26f62c302": {
+      "disease_category": "Acute Appendicitis",
+      "specialty": "Surgery",
+      "difficulty": "medium",
+      "core_pathology_description": "Inflammation of the vermiform appendix, typically presenting with periumbilical pain migrating to RLQ, fever, and nausea.",
+      "required_clinical_hallmarks": [
+        "RLQ tenderness (McBurney point)",
+        "Elevated WBC count",
+        "Anorexia and nausea"
+      ],
+      "variability_params": {
+        "age_range": [
+          10,
+          35
+        ],
+        "sex_options": [
+          "Male",
+          "Female"
+        ],
+        "comorbidity_pool": [
+          "None"
+        ],
+        "severity_levels": [
+          "mild",
+          "moderate",
+          "perforated"
+        ]
+      }
+    },
+    "05d8f553-e789-4133-85c9-0e8fab0943df": {
+      "disease_category": "Pulmonary Embolism",
+      "specialty": "Pulmonology",
+      "difficulty": "hard",
+      "core_pathology_description": "A blood clot in the pulmonary vasculature, leading to V/Q mismatch, hypoxia, and right heart strain. Often stems from DVT.",
+      "required_clinical_hallmarks": [
+        "Sudden onset dyspnea",
+        "Pleuritic chest pain",
+        "Tachycardia",
+        "Hypoxia or elevated D-dimer"
+      ],
+      "variability_params": {
+        "age_range": [
+          30,
+          80
+        ],
+        "sex_options": [
+          "Male",
+          "Female"
+        ],
+        "comorbidity_pool": [
+          "Recent surgery",
+          "Oral contraceptives",
+          "Cancer",
+          "Prolonged immobilization"
+        ],
+        "severity_levels": [
+          "moderate",
+          "massive"
+        ]
+      }
+    },
+    "ee15221a-b43b-48f1-804c-dd4725fb1384": {
+      "disease_category": "Bacterial Meningitis",
+      "specialty": "Neurology",
+      "difficulty": "hard",
+      "core_pathology_description": "Acute purulent infection of the subarachnoid space and meninges, presenting with triad of fever, neck stiffness, and altered mental status.",
+      "required_clinical_hallmarks": [
+        "Nuchal rigidity",
+        "Fever",
+        "Severe headache",
+        "Abnormal CSF profile (low glucose, high protein, high neutrophils)"
+      ],
+      "variability_params": {
+        "age_range": [
+          18,
+          65
+        ],
+        "sex_options": [
+          "Male",
+          "Female"
+        ],
+        "comorbidity_pool": [
+          "Recent URI",
+          "Immunocompromised",
+          "None"
+        ],
+        "severity_levels": [
+          "severe"
+        ]
+      }
+    },
+    "8f717607-38f7-4a84-9c76-bb59c960eafd": {
+      "disease_category": "Gastroenteritis",
+      "specialty": "Gastroenterology",
+      "difficulty": "easy",
+      "core_pathology_description": "Inflammation of the GI tract usually viral or bacterial, causing diarrhea, vomiting, and abdominal cramping. Risk of dehydration.",
+      "required_clinical_hallmarks": [
+        "Watery diarrhea",
+        "Nausea/Vomiting",
+        "Diffuse mild abdominal pain",
+        "Signs of mild/moderate dehydration"
+      ],
+      "variability_params": {
+        "age_range": [
+          5,
+          60
+        ],
+        "sex_options": [
+          "Male",
+          "Female"
+        ],
+        "comorbidity_pool": [
+          "None",
+          "Recent travel"
+        ],
+        "severity_levels": [
+          "mild",
+          "moderate"
+        ]
+      }
+    }
+  }
+}

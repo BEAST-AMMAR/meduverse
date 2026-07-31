@@ -1,0 +1,12 @@
+.git
+.gitignore
+node_modules
+dist
+build
+.npm
+*.log
+build_output.txt
+lint-output.txt
+vite_debug.txt
+frontend_log.txt
+npm_log.txt
