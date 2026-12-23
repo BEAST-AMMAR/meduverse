@@ -4,7 +4,7 @@ MeduVerse is a 2026 state-of-the-art, gamified medical education platform featur
 
 ## Architecture
 
-- **Backend:** FastAPI (Python 3.11) providing asynchronous REST APIs. Uses Google Gemini AI for tutoring & case generation, and connects to Firebase/Firestore (with zero-dependency mock mode fallback).
+- **Backend:** FastAPI (Python 3.11) providing asynchronous REST APIs. Uses a custom circuit-breaker `LLMRouter` (supporting Google Gemini, OpenRouter, and Ollama) for tutoring, drug interaction analysis, and case generation, and connects to Firebase/Firestore (with zero-dependency mock mode fallback).
 - **Frontend:** React + Vite, built with Material UI (MUI) and Framer Motion for responsive interactive UI.
 - **Containerization:** Production multi-stage Docker builds with Nginx SPA serving & non-root FastAPI backend.
 

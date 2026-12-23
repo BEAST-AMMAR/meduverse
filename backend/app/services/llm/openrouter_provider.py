@@ -1,3 +1,4 @@
+import os
 import time
 import httpx
 from .base import LLMProvider, LLMResponse
@@ -40,7 +41,7 @@ class OpenRouterProvider(LLMProvider):
 
             headers = {
                 "Authorization": f"Bearer {self.api_key}",
-                "HTTP-Referer": "http://localhost:8000",
+                "HTTP-Referer": os.getenv("APP_PUBLIC_URL", "http://localhost:8000"),
                 "X-Title": "Meduverse",
                 "Content-Type": "application/json"
             }

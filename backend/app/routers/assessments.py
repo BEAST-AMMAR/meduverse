@@ -17,8 +17,8 @@ def get_quiz(subject: str):
 def submit_quiz(subject: str, request: QuizSubmitRequest, current_user: dict = Depends(get_current_user)):
     uid = current_user['uid']
     
-    if request.total == 0:
-        raise HTTPException(status_code=400, detail="Total cannot be 0")
+    if request.total <= 0 or request.score < 0 or request.score > request.total:
+        raise HTTPException(status_code=400, detail="Invalid score or total")
         
     percentage = int((request.score / request.total) * 100)
     

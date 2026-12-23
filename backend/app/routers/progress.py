@@ -10,10 +10,10 @@ router = APIRouter()
 class RecordActivityRequest(BaseModel):
     activity_type: str = Field(..., description="Type: quiz, case, study_time")
     subject: Optional[str] = None
-    score: Optional[int] = None
-    total: Optional[int] = None
-    minutes: Optional[int] = None
-    xp_earned: Optional[int] = None
+    score: Optional[int] = Field(default=None, ge=0)
+    total: Optional[int] = Field(default=None, gt=0)
+    minutes: Optional[int] = Field(default=None, ge=0, le=1440)
+    xp_earned: Optional[int] = Field(default=None, ge=0, le=5000)
 
 @router.get("/")
 def get_user_progress(current_user: dict = Depends(get_current_user)):
@@ -170,13 +170,11 @@ def record_activity(req: RecordActivityRequest, current_user: dict = Depends(get
     
     return {"message": "Activity recorded", "xp_earned": xp_to_add, "updates": {k: v for k, v in updates.items() if not k.startswith("subject_scores.")}}
 
-from firebase_admin import firestore
-
 @router.get("/leaderboard")
 def get_leaderboard(current_user: dict = Depends(get_current_user)):
-    db = firestore.client()
+    from ..firestore_ops import db
     users_ref = db.collection('users')
-    query = users_ref.order_by('xp', direction=firestore.Query.DESCENDING).limit(10)
+    query = users_ref.order_by('xp', direction=fs.Query.DESCENDING).limit(10)
     docs = query.stream()
     
     leaderboard = []
@@ -185,7 +183,7 @@ def get_leaderboard(current_user: dict = Depends(get_current_user)):
         data = doc.to_dict()
         leaderboard.append({
             "rank": rank,
-            "name": data.get("fullName", "Unknown"),
+            "name": data.get("full_name", data.get("fullName", "Unknown")),
             "xp": data.get("xp", 0),
             "streak": data.get("streak", 0),
             "level": data.get("level", 1),

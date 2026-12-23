@@ -26,8 +26,8 @@ class DiagnoseRequest(BaseModel):
     diagnosis: str = Field(..., max_length=200)
 
 class QuizSubmitRequest(BaseModel):
-    score: int
-    total: int
+    score: int = Field(..., ge=0)
+    total: int = Field(..., gt=0)
 
 class BookmarkRequest(BaseModel):
     pass  # No body needed for toggle

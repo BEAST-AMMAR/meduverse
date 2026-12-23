@@ -49,15 +49,20 @@ class MockDocumentSnapshot:
         return self._data if self._data else {}
 
 class MockQuery:
-    def __init__(self, collection_name, mock_client, filters=None):
+    def __init__(self, collection_name, mock_client, filters=None, order_bys=None):
         self.collection_name = collection_name
         self.mock_client = mock_client
         self.filters = filters or []
+        self.order_bys = order_bys or []
         self._limit = None
 
     def where(self, field, op, value):
         new_filters = self.filters + [(field, op, value)]
-        return MockQuery(self.collection_name, self.mock_client, new_filters)
+        return MockQuery(self.collection_name, self.mock_client, new_filters, self.order_bys)
+
+    def order_by(self, field, direction="ASCENDING"):
+        new_orders = self.order_bys + [(field, str(direction).upper())]
+        return MockQuery(self.collection_name, self.mock_client, self.filters, new_orders)
 
     def limit(self, count):
         self._limit = count
@@ -76,7 +81,14 @@ class MockQuery:
                         break
             if match:
                 results.append(MockDocumentSnapshot(doc_id, data, MockDocument(self.collection_name, doc_id, self.mock_client)))
-        
+
+        for field, direction in reversed(self.order_bys):
+            reverse = "DESC" in direction
+            results.sort(
+                key=lambda snap: (snap.to_dict().get(field) is not None, snap.to_dict().get(field, "")),
+                reverse=reverse,
+            )
+
         if self._limit is not None:
             results = results[:self._limit]
         return results
@@ -100,11 +112,32 @@ class MockCollection:
     def where(self, field, op, value):
         return MockQuery(self.name, self.mock_client).where(field, op, value)
 
+    def order_by(self, field, direction="ASCENDING"):
+        return MockQuery(self.name, self.mock_client).order_by(field, direction)
+
     def limit(self, count):
         return MockQuery(self.name, self.mock_client).limit(count)
 
     def stream(self):
         return MockQuery(self.name, self.mock_client).stream()
+
+class MockWriteBatch:
+    def __init__(self):
+        self._ops = []
+
+    def update(self, doc_ref, data):
+        self._ops.append(("update", doc_ref, data))
+
+    def set(self, doc_ref, data):
+        self._ops.append(("set", doc_ref, data))
+
+    def commit(self):
+        for op, doc_ref, data in self._ops:
+            if op == "update":
+                doc_ref.update(data)
+            elif op == "set":
+                doc_ref.set(data)
+        self._ops.clear()
 
 class MockFirestoreClient:
     def __init__(self, file_path):
@@ -124,6 +157,9 @@ class MockFirestoreClient:
 
     def collection(self, name):
         return MockCollection(name, self)
+
+    def batch(self):
+        return MockWriteBatch()
 
     def _get_collection(self, collection_name):
         return self.db.get(collection_name, {})

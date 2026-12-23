@@ -40,8 +40,7 @@ def get_current_user(request: Request):
         decoded_token = verify_token(token)
         return decoded_token
     except Exception as e:
-        import logging
-        logging.warning(f"Token verification failed: {e}")
+        logger.warning(f"Token verification failed: {e}")
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Invalid authentication token",

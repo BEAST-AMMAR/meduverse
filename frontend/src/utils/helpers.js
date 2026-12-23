@@ -23,7 +23,7 @@ export const getScoreLabel = (score) => {
 };
 
 export const getRiskColor = (severity) => {
-  const map = { Safe: '#2E7D32', Moderate: '#ED6C02', Severe: '#D32F2F', Dangerous: '#B71C1C' };
+  const map = { Safe: '#2E7D32', Minor: '#0288D1', Moderate: '#ED6C02', Severe: '#D32F2F', Dangerous: '#B71C1C', Unknown: '#757575' };
   return map[severity] || '#757575';
 };
 

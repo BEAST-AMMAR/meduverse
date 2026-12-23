@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { Box, Card, CardContent, Typography, Grid, TextField, Autocomplete, Chip, Tabs, Tab, useTheme, Table, TableBody, TableRow, TableCell, CircularProgress } from '@mui/material';
+import { Box, Card, CardContent, Typography, Grid, TextField, Autocomplete, Chip, Tabs, Tab, useTheme, Table, TableBody, TableRow, TableCell, CircularProgress, Alert } from '@mui/material';
 import { motion } from 'framer-motion';
 import { drugDatabase } from '../data/drugData';
 import { getRiskColor } from '../utils/helpers';
@@ -10,6 +10,7 @@ const DrugInteractionLab = () => {
   const [drugB, setDrugB] = useState(null);
   const [tab, setTab] = useState(0);
   const [loading, setLoading] = useState(false);
+  const [error, setError] = useState(null);
   const [interactionData, setInteractionData] = useState(null);
   const theme = useTheme();
   const isDark = theme.palette.mode === 'dark';
@@ -18,6 +19,8 @@ const DrugInteractionLab = () => {
     const fetchInteraction = async () => {
       if (drugA && drugB) {
         setLoading(true);
+        setError(null);
+        setInteractionData(null);
         try {
           const [interactionRes, foodA, foodB, pregA, pregB] = await Promise.all([
             api.get(`/drugs/interactions?drugA=${encodeURIComponent(drugA.name)}&drugB=${encodeURIComponent(drugB.name)}`),
@@ -31,12 +34,19 @@ const DrugInteractionLab = () => {
             foodInteractions: [...foodA, ...foodB],
             pregnancyWarnings: [...pregA, ...pregB]
           });
-        } catch (error) {
-          console.error("Failed to fetch interaction", error);
+        } catch (err) {
+          console.error("Failed to fetch interaction", err);
+          let message = err?.message || 'Interaction service temporarily unavailable. Consult an authoritative clinical reference.';
+          try {
+            const parsed = JSON.parse(message);
+            if (parsed?.message) message = parsed.message;
+          } catch {}
+          setError(message);
         } finally {
           setLoading(false);
         }
       } else {
+        setError(null);
         setInteractionData(null);
       }
     };
@@ -79,6 +89,19 @@ const DrugInteractionLab = () => {
               <Tab label="Pregnancy Warnings" />
             </Tabs>
             <CardContent sx={{ p: 3 }}>
+              {loading ? (
+                <Box sx={{ display: 'flex', justifyContent: 'center', py: 4 }}>
+                  <CircularProgress />
+                </Box>
+              ) : error ? (
+                <Alert severity="error" sx={{ borderRadius: '12px' }}>
+                  <Typography variant="subtitle2" sx={{ fontWeight: 700 }}>
+                    Interaction Status: Unknown (Service Unavailable)
+                  </Typography>
+                  <Typography variant="body2">{error}</Typography>
+                </Alert>
+              ) : (
+                <>
               {tab === 0 && (interaction ? (
                 <Box>
                   <Box sx={{ display: 'flex', alignItems: 'center', gap: 2, mb: 3 }}>
@@ -114,6 +137,8 @@ const DrugInteractionLab = () => {
                   </CardContent>
                 </Card>
               )) : <Box sx={{ textAlign: 'center', py: 4 }}><Typography color="text.secondary">No pregnancy warnings for selected drugs</Typography></Box>)}
+                </>
+              )}
             </CardContent>
           </Card>
         </motion.div>

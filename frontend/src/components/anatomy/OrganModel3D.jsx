@@ -10,15 +10,15 @@ import { ZoomIn, ZoomOut, Fullscreen, FullscreenExit, CenterFocusStrong, Info } 
 
 /* ── System-to-Image mapping ── */
 const ANATOMY_IMAGES = {
-  cardiovascular: { src: '/anatomy/heart.png', label: 'Cardiovascular System', description: 'Heart, arteries, veins & blood vessels' },
-  nervous:        { src: '/anatomy/brain.png', label: 'Nervous System', description: 'Brain, spinal cord & peripheral nerves' },
-  respiratory:    { src: '/anatomy/lungs.png', label: 'Respiratory System', description: 'Lungs, trachea, bronchi & diaphragm' },
-  skeletal:       { src: '/anatomy/skeleton.png', label: 'Skeletal System', description: '206 bones forming the structural framework' },
-  muscular:       { src: '/anatomy/muscles.png', label: 'Muscular System', description: '600+ muscles enabling movement' },
-  digestive:      { src: '/anatomy/digestive.png', label: 'Digestive System', description: 'Stomach, liver, intestines & GI tract' },
-  urinary:        { src: '/anatomy/kidney.png', label: 'Urinary System', description: 'Kidneys, ureters & bladder' },
-  endocrine:      { src: '/anatomy/endocrine.png', label: 'Endocrine System', description: 'Thyroid, pancreas & hormone glands' },
-  reproductive:   { src: '/anatomy/reproductive.png', label: 'Reproductive System', description: 'Reproductive organs & structures' },
+  cardiovascular: { src: '/anatomy/heart.webp', label: 'Cardiovascular System', description: 'Heart, arteries, veins & blood vessels' },
+  nervous:        { src: '/anatomy/brain.webp', label: 'Nervous System', description: 'Brain, spinal cord & peripheral nerves' },
+  respiratory:    { src: '/anatomy/lungs.webp', label: 'Respiratory System', description: 'Lungs, trachea, bronchi & diaphragm' },
+  skeletal:       { src: '/anatomy/skeleton.webp', label: 'Skeletal System', description: '206 bones forming the structural framework' },
+  muscular:       { src: '/anatomy/muscles.webp', label: 'Muscular System', description: '600+ muscles enabling movement' },
+  digestive:      { src: '/anatomy/digestive.webp', label: 'Digestive System', description: 'Stomach, liver, intestines & GI tract' },
+  urinary:        { src: '/anatomy/kidney.webp', label: 'Urinary System', description: 'Kidneys, ureters & bladder' },
+  endocrine:      { src: '/anatomy/endocrine.webp', label: 'Endocrine System', description: 'Thyroid, pancreas & hormone glands' },
+  reproductive:   { src: '/anatomy/reproductive.webp', label: 'Reproductive System', description: 'Reproductive organs & structures' },
 };
 
 const SYSTEM_COLORS = {

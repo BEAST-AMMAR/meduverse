@@ -135,6 +135,8 @@ Make the case realistic, challenging, and unambiguous when all clues are gathere
     if not generated_case:
         # Fallback to static case
         static_case = get_random_static_case()
+        if not static_case:
+            raise HTTPException(status_code=404, detail="No cases available")
         public_presentation = {
             "demographics": {"age": static_case.get("age", 45), "sex": static_case.get("gender", "Unknown")},
             "chief_complaint": static_case.get("chief_complaint", "Unknown"),
